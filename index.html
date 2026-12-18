@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dr. Maheswar Pradhan · Climate scientist</title>
+<meta name="claude:search" content="A personal academic website with a photo gallery and at-a-glance figures, for a climate scientist working on air–sea interaction and monsoon prediction. Visitors read about research themes, career, talks and service, and search a filterable publication list. It opens with an animated map of monsoon winds blowing over warm ocean water, in deep sea blue with a warm sea-surface-temperature red accent. Similar to a researcher homepage or faculty profile.">
+<meta name="description" content="Climate scientist at IITM Pune studying ocean–atmosphere interaction, coupled climate models and seasonal monsoon prediction.">
+<meta property="og:title" content="Dr. Maheswar Pradhan">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a29);--soft:light-dark(#eaf3f9,#0c2537);--ink:light-dark(#0c1c2b,#e7eff5);--mute:light-dark(#4d6274,#9db3c4);--line:light-dark(#d3e2ec,#1f3c52);--sea:light-dark(#0a5c8c,#5fb0e0);--deep:#08385a;--hot:light-dark(#d4402a,#ff7a5c);--card:light-dark(#ffffff,#0e2a3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:600}h3{font-size:20px;font-weight:600}
+a{color:var(--sea)}.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,104px)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.kick{color:var(--hot)!important;font-weight:700;font-size:15px;margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(10px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:600 17px Archivo,sans-serif;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:50%;object-fit:cover;border:2px solid #ffffff55}
+nav.links{display:flex;gap:4px;overflow-x:auto}
+nav.links a{color:#d6e7f3;text-decoration:none;font-size:15px;padding:10px 10px;border-radius:8px;white-space:nowrap}
+nav.links a:hover{color:#fff;background:#ffffff14}
+#menu{display:none;background:none;border:1.5px solid #ffffff55;color:#fff;border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer}
+@media(max-width:900px){#menu{display:block}nav.links{position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--deep);padding:8px 16px 16px;display:none}nav.links.open{display:flex}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#top"><img src="assets/images/site/portrait.jpg" alt="">Maheswar Pradhan</a>
+<button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Open menu">☰</button>
+<nav class="links" id="nav" aria-label="Main">
+<a href="#about">About</a><a href="#research">Research</a><a href="#career">Career</a><a href="#publications">Publications</a><a href="#talks">Talks</a><a href="#moments">Moments</a><a href="#service">Service</a><a href="wemetocn.html">WeMetOcn</a><a href="#contact">Contact</a>
+</nav></div></header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(86vh,760px);padding-block:48px}
+.hero h1{font-size:clamp(38px,5.4vw,66px);font-weight:700;margin:6px 0 20px}
+.hero .role{font-size:19px;color:#bcd6e8;margin:0}
+.hero .lede{font-size:19px;color:#e3eef6;max-width:34em;margin:0 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.pri{background:#fff;color:var(--deep);border-color:#fff}
+.hero .btn.sec{color:#fff}
+.hero .ids{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:32px;font-size:15px}
+.hero .ids a{color:#9fd0f0}
+figure.map{margin:0;position:relative;aspect-ratio:1.22;border-radius:18px;overflow:hidden;background:#0b4468;box-shadow:0 30px 80px #0006}
+figure.map canvas{width:100%;height:100%;display:block}
+figure.map figcaption{position:absolute;left:14px;bottom:12px;right:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:#e6f1f8;text-shadow:0 1px 3px #0009}
+.scale{display:flex;align-items:center;gap:6px}.scale i{display:block;width:90px;height:8px;border-radius:4px;background:linear-gradient(90deg,#235ca0,#4696cd,#96cde1,#f5e1a0,#ee965a,#cd462d)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0}}
+@media(max-width:560px){figure.map{overflow:visible;aspect-ratio:auto;background:none;box-shadow:none}figure.map canvas{border-radius:18px;aspect-ratio:1.22;height:auto;background:#0b4468}figure.map figcaption{position:static;margin-top:10px;text-shadow:none;color:#bcd6e8}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+<div>
+<p class="role">Scientist E · Monsoon Mission Group, IITM Pune</p>
+<h1>Dr. Maheswar Pradhan</h1>
+<p class="lede">I study how the ocean and atmosphere trade heat, moisture and momentum, and how getting that exchange right in coupled models improves monsoon forecasts, from the daily cycle to the coming season.</p>
+<div class="ctas"><a class="btn pri" href="#research">See my research</a><a class="btn sec" href="#contact">Get in touch</a></div>
+<div class="ids"><a href="https://scholar.google.co.in/citations?hl=en&user=F-kWc3IAAAAJ">Google Scholar ↗</a><a href="https://orcid.org/0000-0003-4291-6431">ORCID ↗</a><a href="https://tropmet.res.in/131-Maheswar%20%20Pradhan-scientist_detail">IITM profile ↗</a></div>
+</div>
+<figure class="map"><canvas id="sky" aria-label="Animated illustration of south-west monsoon winds blowing across a warm Indian Ocean towards India" role="img"></canvas>
+<figcaption><span>Monsoon winds over warm seas · illustrative</span><span class="scale">cool <i></i> warm SST</span></figcaption></figure>
+</div></section>
+
+<style>
+.stats{background:var(--soft);padding-block:28px}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stats b{display:block;font:700 clamp(34px,4.5vw,52px)/1 Archivo,sans-serif;color:var(--sea)}
+.stats .wrap>div:first-child b{color:var(--hot)}
+.stats span{color:var(--mute);font-size:15px}
+@media(max-width:620px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="stats" aria-label="At a glance"><div class="wrap">
+<div><b id="pubN">–</b><span>publications and reports</span></div>
+<div><b id="yrsN">–</b><span>years at IITM</span></div>
+<div><b id="talkN">–</b><span>conference talks</span></div>
+<div><b id="stuN">–</b><span>students guided</span></div>
+</div></section>
+
+<style>
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about p{color:var(--mute);max-width:62ch}.about p.big{font-size:20px;color:var(--ink)}
+.about h2{margin-bottom:22px}.about .links{display:flex;flex-wrap:wrap;gap:8px 24px}
+.facts{background:var(--soft);border-radius:18px;padding:28px}
+.facts img{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin-bottom:18px}
+.facts dl{margin:0;display:grid;gap:14px}.facts dt{font-size:14px;color:var(--mute)}.facts dd{margin:0;font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}.tags span{font-size:14px;font-weight:600;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:3px 11px}
+@media(max-width:800px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about"><div class="wrap">
+<div>
+<p class="kick">About</p>
+<h2>Better forecasts start with a better picture of the coupled system</h2>
+<p class="big">I work in the Monsoon Mission Group at the Indian Institute of Tropical Meteorology, Pune, on the processes that shape the Indian summer monsoon and how predictable it is.</p>
+<p>My research combines coupled modelling, turbulent flux parameterization, coupled data assimilation and monsoon forecasting. It has included observing system experiments, seasonal prediction of monsoon onset, model intercomparison and improving air–sea fluxes.</p>
+<p>I was part of the core team that developed India’s next-generation Monsoon Mission Coupled Forecast System version 2 (MMCFSv2). I also built automated forecasting algorithms that the India Meteorological Department (IMD) now uses operationally for seasonal forecasts of the Indian summer monsoon. With IMD, I help prepare and disseminate ENSO–IOD bulletins and long-range forecasts of rainfall and air temperature.</p>
+<p class="links"><a href="https://tropmet-my.sharepoint.com/:b:/g/personal/maheswar_tropmet_onmicrosoft_com/EZIHq7j2_xJDgzwNUTso8GsBVuGFYbaDYEOHE-Ob9c84Tg?e=MLQOl2"><b>Download CV ↗</b></a><a href="https://drive.google.com/file/d/1BZB0-eCOPPIqW7NuufTFUsqaC6lMn8rV/view"><b>Research highlights (PDF) ↗</b></a></p>
+</div>
+<aside class="facts">
+<img src="assets/images/site/portrait.jpg" alt="Portrait of Maheswar Pradhan">
+<dl>
+<div><dt>Position</dt><dd>Scientist E, IITM Pune</dd></div>
+<div><dt>PhD</dt><dd>Climate Studies, IIT Bombay (2024)</dd></div>
+<div><dt>Models developed and run</dt><dd>CFSv2, MMCFSv2, GFS, MOM</dd></div>
+<div><dt>Model data analysed</dt><dd>ENSEMBLES, SINTEX-F2, NMME, UKMO, ECMWF</dd></div>
+<div><dt>Languages</dt><dd>English, Hindi, Odia</dd></div>
+<div><dt>Away from the models</dt><dd>Travelling, cricket, badminton</dd></div>
+<div><dt>Tools</dt><dd class="tags"><span>Python</span><span>Fortran</span><span>NCL</span><span>MATLAB</span></dd></div>
+</dl>
+</aside>
+</div></section>
+
+<style>
+.research{background:var(--soft)}
+.research .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.research .head p{max-width:40ch;color:var(--mute);margin:0}
+.themes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.theme{background:var(--card);border-radius:16px;padding:24px}
+.theme svg{width:56px;height:56px;margin-bottom:14px;color:var(--sea)}
+.theme:nth-child(even) svg{color:var(--hot)}
+.theme p{color:var(--mute);font-size:16px;margin:8px 0 0}
+@media(max-width:980px){.themes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.themes{grid-template-columns:1fr}}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center;margin-top:clamp(48px,7vw,88px)}
+.feat p{color:var(--mute)}
+.cycle{background:var(--deep);border-radius:18px;padding:22px;color:#d9e9f4}
+.cycle svg{width:100%;height:auto;display:block}
+.cycle small{font-size:13px;color:#9fc0d8}
+@media(max-width:820px){.feat{grid-template-columns:1fr}}
+</style>
+<section class="research" id="research"><div class="wrap">
+<div class="head"><div><p class="kick">Research</p><h2>Questions that connect ocean and sky</h2></div><p>From hourly surface fluxes to seasonal rainfall: how the pieces of the climate system influence one another.</p></div>
+<div class="themes">
+<article class="theme"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M6 38c6-5 11-5 17 0s11 5 17 0 8-4 10-2"/><path d="M6 46c6-5 11-5 17 0s11 5 17 0 8-4 10-2"/><path d="M18 28V10m-5 5 5-5 5 5M36 10v18m-5-5 5 5 5-5"/></svg><h3>Fluxes and coupling</h3><p>Turbulent heat and momentum flux parameterization in ocean and coupled models, and what it means for realistic simulations.</p></article>
+<article class="theme"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="28" cy="28" r="20"/><path d="M28 14v14l9 6"/></svg><h3>Ocean diurnal cycle</h3><p>Daily sea-surface temperature swings and their interaction with atmospheric processes and longer climate timescales.</p></article>
+<article class="theme"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M14 30a10 10 0 0 1 3-19 13 13 0 0 1 24 4 8 8 0 0 1 1 15Z"/><path d="M18 38l-3 7m12-7-3 7m12-7-3 7"/></svg><h3>Monsoon predictability</h3><p>Seasonal prediction, onset variability, ocean drivers and what limits monsoon forecast skill.</p></article>
+<article class="theme"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M28 8v30"/><circle cx="28" cy="8" r="3"/><path d="M16 38h24l-4 10H20Z"/><path d="M10 50c6-3 12-3 18 0s12 3 18 0"/><path d="M19 17a13 13 0 0 1 18 0M15 12a19 19 0 0 1 26 0"/></svg><h3>Observing and assimilation</h3><p>Observing system experiments and coupled data assimilation: how moored buoys and other observations support better forecasts.</p></article>
+</div>
+<div class="feat">
+<div class="cycle"><svg id="diurnal" viewBox="0 0 520 260" role="img" aria-label="Sketch of sea-surface temperature rising after sunrise, peaking in mid-afternoon and falling overnight"></svg><small>Typical daily rise and fall of sea-surface temperature on a calm, sunny day · illustrative</small></div>
+<div><p class="kick">Featured work</p><h2>Putting the ocean’s daily rhythm into the forecast</h2>
+<p>In coupled models, the timing and size of daily sea-surface temperature changes can shape atmospheric variability. Work with CFSv2 explored how representing the ocean diurnal cycle, and improving air–sea fluxes with the COARE algorithm, affects simulations from the daily scale to the seasonal mean.</p>
+<p>It is part of a broader effort to understand model biases and improve the physical processes that matter for monsoon prediction.</p>
+<a class="btn" href="https://doi.org/10.5194/gmd-17-709-2024">Read about MMCFSv2 ↗</a></div>
+</div>
+</div></section>
+
+<style>
+.career h2{margin-bottom:10px}.career .sub{color:var(--mute);margin:0 0 36px}
+.tl{display:grid;gap:10px}
+.axis,.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:16px;align-items:center}
+.row b{display:block;font-weight:600}.row span{font-size:14px;color:var(--mute)}
+.track{position:relative;height:30px;background:var(--soft);border-radius:8px}
+.bar{position:absolute;top:0;bottom:0;border-radius:8px;background:var(--sea);color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;padding-inline:8px;white-space:nowrap;overflow:hidden}
+.bar.edu{background:var(--hot)}.bar.now{background:linear-gradient(90deg,var(--sea),color-mix(in srgb,var(--sea) 55%,transparent))}
+.axis .ticks{position:relative;height:20px;font-size:13px;color:var(--mute)}.axis .ticks span{position:absolute;transform:translateX(-50%)}
+.key{display:flex;gap:18px;font-size:14px;color:var(--mute);margin-top:16px}.key i{display:inline-block;width:12px;height:12px;border-radius:3px;background:var(--sea);margin-right:6px;vertical-align:-1px}.key i.e{background:var(--hot)}
+@media(max-width:620px){.axis,.row{grid-template-columns:1fr;gap:4px}.axis div:first-child{display:none}.row{margin-bottom:6px}.bar{font-size:0;padding:0}.track{height:14px}.bar{border-radius:5px}}
+.row em{font-style:normal}@media(min-width:621px){.row em{display:none}}
+</style>
+<section class="career" id="career"><div class="wrap">
+<p class="kick">Career and education</p>
+<h2>From instrumentation engineering to monsoon prediction</h2>
+<p class="sub">More than a decade at IITM, with a PhD from IIT Bombay along the way.</p>
+<div class="tl" id="tl"></div>
+<div class="key"><span><i></i>Position at IITM</span><span><i class="e"></i>Education</span></div>
+</div></section>
+
+<style>
+.pubs{background:var(--soft)}
+.pubs .head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:28px}
+.years{display:flex;align-items:end;gap:4px;height:90px;width:min(100%,460px)}
+.years button{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:end;height:100%;gap:4px;font-size:12px;color:var(--mute);flex:1 1 0;min-width:0;min-height:44px}
+.years button i{display:block;width:min(22px,100%);background:var(--sea);border-radius:4px 4px 0 0;opacity:.85}
+.years button[aria-pressed=true] i{background:var(--hot);opacity:1}.years button[aria-pressed=true]{color:var(--ink);font-weight:700}
+.years button:focus-visible{outline:3px solid var(--hot)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:18px}
+.tools input{flex:1 1 260px;font:inherit;font-size:16px;min-height:46px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+.chip{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:6px 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+#count{color:var(--mute);font-size:15px;margin:0 0 10px}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plist li{background:var(--card);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:14px}
+@media(max-width:560px){.plist li{grid-template-columns:1fr;gap:2px}}
+.plist .y{font:700 17px Archivo,sans-serif;color:var(--sea)}
+.plist h3{font-size:18px;line-height:1.3}.plist h3 a{color:var(--ink);text-decoration:none}.plist h3 a:hover{color:var(--sea);text-decoration:underline}
+.plist .j{font-style:italic;font-size:15px;margin-top:4px}.plist .au{font-size:14px;color:var(--mute);margin-top:2px}
+.plist mark{background:none;color:var(--hot);font-weight:700}
+.badge{display:inline-block;font:600 12px 'Source Sans 3',sans-serif;border-radius:6px;padding:1px 7px;margin-left:6px;vertical-align:2px;background:var(--hot);color:#fff}
+.badge.t{background:var(--line);color:var(--ink)}
+#more{margin-top:16px}
+</style>
+<section class="pubs" id="publications"><div class="wrap">
+<div class="head"><div><p class="kick">Publications</p><h2>Selected work in print</h2></div>
+<div class="years" id="years" aria-label="Filter by year"></div></div>
+<div class="tools">
+<input id="q" type="search" placeholder="Search titles, journals or co-authors" aria-label="Search publications">
+<button class="chip" data-t="all" aria-pressed="true">All</button><button class="chip" data-t="journal" aria-pressed="false">Journal articles</button><button class="chip" data-t="report" aria-pressed="false">Reports</button>
+</div>
+<p id="count" aria-live="polite"></p>
+<ol class="plist" id="plist"></ol>
+<button class="btn chip" id="more" hidden>Show all</button>
+</div></section>
+
+<style>
+.talks .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(24px,5vw,64px)}
+.talk{display:grid;grid-template-columns:4em minmax(0,1fr);gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.talk:last-child{border-bottom:1px solid var(--line)}
+.talk b{font:700 17px Archivo,sans-serif;color:var(--hot)}.talk p{margin:0;font-weight:600}.talk small{display:block;color:var(--mute);font-size:15px;font-weight:400}
+@media(max-width:800px){.talks .grid{grid-template-columns:1fr}}
+</style>
+<section class="talks" id="talks"><div class="wrap grid">
+<div><p class="kick">Talks</p><h2>Sharing ideas across disciplines</h2><p style="color:var(--mute)">Selected conference contributions and invited talks.</p></div>
+<div id="talklist"></div>
+</div></section>
+
+<style>
+.moments{background:var(--soft)}
+.moments .head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.moments .nav{display:flex;gap:8px}
+.moments .nav button{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:20px;cursor:pointer}
+.reel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.reel figure{flex:0 0 min(78%,420px);scroll-snap-align:start;margin:0;background:var(--card);border-radius:16px;overflow:hidden}
+.reel figure.wide{flex-basis:min(92%,640px)}
+.reel img{display:block;width:100%;height:300px;object-fit:cover}
+.reel figcaption{padding:14px 16px 16px;font-size:15px;color:var(--mute)}.reel figcaption b{display:block;color:var(--ink);font-size:16px}
+</style>
+<section class="moments" id="moments"><div class="wrap">
+<div class="head"><div><p class="kick">Moments</p><h2>Conferences, workshops and fieldwork</h2></div>
+<div class="nav"><button id="prev" aria-label="Previous photo">←</button><button id="next" aria-label="Next photo">→</button></div></div>
+<div class="reel" id="reel" tabindex="0" aria-label="Photo gallery">
+<figure class="wide"><img src="assets/images/site/omdp.jpg" alt="Large group photo of workshop participants on the steps of the National Center for Atmospheric Research" loading="lazy"><figcaption><b>Ocean Model Development workshop</b>National Center for Atmospheric Research, Boulder</figcaption></figure>
+<figure><img src="assets/images/site/kigali.jpg" alt="Maheswar standing in a wide green grassland under a cloudy sky" loading="lazy" style="object-position:50% 60%"><figcaption><b>Kigali, Rwanda</b>Around the WCRP Open Science Conference, 2023</figcaption></figure>
+<figure><img src="assets/images/site/tropmet.jpg" alt="Maheswar smiling on stage wearing a TROPMET-2023 lanyard" loading="lazy" style="object-position:50% 30%"><figcaption><b>TROPMET-2023</b>National symposium on tropical meteorology</figcaption></figure>
+<figure class="wide"><img src="assets/images/site/training.jpg" alt="Maheswar receiving a certificate in front of a projected slide" loading="lazy" style="object-position:50% 25%"><figcaption><b>Training programme for scientists</b>Department of Science and Technology, Government of India</figcaption></figure>
+</div>
+</div></section>
+
+<style>
+.service{background:var(--deep);color:#e3eef6}
+.service .kick{color:#ff8f73!important}
+.service .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.service .box{background:#ffffff0f;border-radius:16px;padding:24px}
+.service ul{margin:12px 0 0;padding-left:1.1em;color:#c8dcea}.service li{margin-bottom:6px}
+@media(max-width:900px){.service .grid{grid-template-columns:1fr}}
+</style>
+<section class="service" id="service"><div class="wrap">
+<p class="kick">Community and service</p><h2>Research grows through collaboration</h2>
+<div class="grid">
+<div class="box"><h3>Scientific networks</h3><ul><li>Member, WCRP Global Extremes Platform Contact Group</li><li>Member, WCRP–GEWEX Asian–Australian Monsoons Working Group</li><li>Life Member, Indian Meteorological Society</li><li>Life Member, Ocean Society of India</li><li>Panelist, US CLIVAR workshop on Tropical Pacific Observing Needs to Advance Process Understanding and Representation in Models</li></ul></div>
+<div class="box"><h3>Editorial</h3><ul><li>Review Editor, Frontiers in Climate</li><li>Guest Editor, Journal of Meteorological Research special issue on the 2025 Asian summer monsoon</li></ul></div>
+<div class="box"><h3>Student guidance</h3><ul id="students"><li>Sakshi Shimbre · MSc, Savitribai Phule Pune University</li><li>Sree Siva A. C. · MSc, CUSAT</li><li>Tina Khatun · MSc/MTech, Savitribai Phule Pune University</li></ul></div>
+</div>
+</div></section>
+
+<style>
+.group .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.group p{color:var(--mute)}
+.roster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.roster span{background:var(--soft);border-radius:12px;padding:12px 16px;font-weight:600}.roster small{display:block;font-weight:400;color:var(--mute);font-size:14px}@media(max-width:420px){.roster{grid-template-columns:1fr}}
+.member{display:flex;gap:18px;align-items:center;background:var(--soft);border-radius:16px;padding:20px}
+.member img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.member p{margin:2px 0 0;font-size:15px}
+.member a{font-size:15px;font-weight:600;margin-right:14px}
+@media(max-width:800px){.group .wrap{grid-template-columns:1fr}}
+</style>
+<section class="group" id="group"><div class="wrap">
+<div><p class="kick">Research group</p><h2>WeMetOcn</h2><p>My lab focuses on improving air–sea interaction in climate models: from bulk flux algorithms and direct flux measurements to the ocean diurnal cycle and coupled monsoon forecasts. Seven members, from MSc student to project scientists.</p><a class="btn" href="wemetocn.html">Visit the WeMetOcn page →</a></div>
+<div class="roster">
+<span>Dr. Maheswar Pradhan<small>Group lead</small></span><span>Dr. Shubhika Goel<small>Research Associate</small></span><span>Dr. Sachin Budakoti<small>Project Scientist</small></span><span>Dr. Soma Misra<small>Project Scientist</small></span><span>Ms. Krishnendu E.<small>Project Associate</small></span><span>Ms. Priyanka C.K.<small>Project Associate</small></span><span>Ms. Shravani Kalamshere<small>MSc Student</small></span>
+</div>
+</div></section>
+
+<style>
+.contact{background:var(--sea);color:#fff}
+:root[data-theme=dark] .contact{background:#0b4468}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .contact{background:#0b4468}}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.contact .kick{color:#ffd2c4!important}.contact p{color:#e1eef7}
+.contact .card{background:#ffffff16;border-radius:16px;padding:26px}
+.contact .card a{color:#fff;font-weight:600;display:block;padding:6px 0}
+.contact .social{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}.contact .card .social a{display:inline-block;padding:8px 14px;border:1.5px solid #ffffff66;border-radius:999px;font-size:15px}
+.contact .btn{background:#fff;color:var(--deep);border-color:#fff;margin-top:8px}
+@media(max-width:800px){.contact .wrap{grid-template-columns:1fr}}
+footer{background:var(--deep);color:#9fc0d8;font-size:15px;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer a{color:#d6e7f3}
+</style>
+<section class="contact" id="contact"><div class="wrap">
+<div><p class="kick">Contact</p><h2>Let’s talk about a good question</h2><p>For research enquiries, collaboration, student guidance, or simply to talk climate science. Feel free to start a conversation by email.</p><a class="btn" href="mailto:maheswar@tropmet.res.in">Email maheswar@tropmet.res.in</a></div>
+<div class="card"><h3>Monsoon Mission Group</h3><p>Indian Institute of Tropical Meteorology<br>Dr. Homi Bhabha Road, Pashan<br>Pune, Maharashtra 411008, India</p>
+<a href="tel:+912025904306">+91 20 2590 4306</a><a href="mailto:maheswar@tropmet.res.in">maheswar@tropmet.res.in</a><a href="https://tropmet.res.in/131-Maheswar%20%20Pradhan-scientist_detail">IITM profile ↗</a><a href="https://docs.google.com/forms/d/e/1FAIpQLSc7QeB7yWKKFIRhSgz-EQeDo6iA71p1NNXeb_rf6RouYLtiXQ/viewform?usp=sf_link">Ask a question (form) ↗</a>
+<p class="social"><a href="https://github.com/maheswariitm">GitHub</a><a href="https://www.linkedin.com/in/maheswar-pradhan-08356925/">LinkedIn</a><a href="https://twitter.com/maheswar_cet">X / Twitter</a></p></div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Dr. Maheswar Pradhan · IITM Pune</span><span><a href="https://scholar.google.co.in/citations?hl=en&user=F-kWc3IAAAAJ">Scholar</a> · <a href="https://orcid.org/0000-0003-4291-6431">ORCID</a> · <a href="#top">Back to top ↑</a></span></div></footer>
+
+<script>
+const EMBEDDED_PUBS = [{"year": 2026, "type": "journal", "authors": "Srivastava, Ankur, Pradhan, M., Martin, G. M., Ineson, S., & Rao, S. A.", "title": "Role of Westerly Wind Bursts in driving the multi-year negative Indian Ocean Dipole of 2021–2022", "journal": "Mausam, 77(4), 1285–1294", "doi": "https://doi.org/10.54302/mausam.v77i4.7601", "latest": true}, {"year": 2026, "type": "journal", "authors": "Lin Wang, Zizhen Dong, Seok-Woo Son, Peng Hu, Raghavendra Ashrit, Yana Li, Thea Turkington, Hui Su, Donaldi Permana, Fengfei Song, Joseph Basconcillo, Shiromani Jayawardena, Tim Cowan, Rajashree Naha, Vladimir Semenov, Hiroshi G. Takahashi, Maheswar Pradhan", "title": "The 2025 Asian Summer Monsoon: Excessive Rainfall, High-impact Weather, and Climate Extremes", "journal": "Journal of Meteorological Research", "doi": "https://doi.org/10.1007/s13351-026-6228-9"}, {"year": 2026, "type": "journal", "authors": "Priyanka C.K, Maheswar Pradhan, Ankur Srivastava, Krishnendu E", "title": "Regional Contrast in Performance and Uncertainty of Bulk Air–Sea Flux Algorithms in the Arabian Sea and Bay of Bengal", "journal": "Regional Studies in Marine Science, 105392", "doi": "https://doi.org/10.1016/j.rsma.2026.105392"}, {"year": 2026, "type": "journal", "authors": "McTaggart-Cowan R., Magnusson L., Polichtchouk I., …, Pradhan M., Rath S., Richardson D.S., Separovic L., Reboita M.S., Skok G., Srivastava Ankur, Tolstykh M., … et al.", "title": "WP-MIP: An Artificial Intelligence, Hybrid, and Physically Based Model Intercomparison Project for Weather Prediction", "journal": "Bulletin of the American Meteorological Society", "doi": "https://doi.org/10.1175/BAMS-D-26-0012.1"}, {"year": 2026, "type": "journal", "authors": "Pradhan, M., C.K., P., Rao, S.A., Srivastava A., E. K.", "title": "SamudraFlux: leveraging direct flux measurements", "journal": "Theoretical and Applied Climatology, 157, 555", "doi": "https://doi.org/10.1007/s00704-026-06460-z"}, {"year": 2026, "type": "report", "authors": "Rao, K.P.C., Kumar, G.K., Subbarao, A.V.M., Dhulipala, R., Kumar, S., Srivastava, A., Pradhan, M., Rao, S.A., Vishnoi, L., Pai, D.S., et al.", "title": "Anticipatory Action and Response Plan for Maharashtra: Managing Agricultural Risks from El Niño-Induced Below-Normal Conditions", "journal": "ICRISAT, Hyderabad, India, in collaboration with ICAR-CRIDA, ILRI, IITM, and IMD", "pdf": "http://oar.icrisat.org/id/eprint/13644"}, {"year": 2026, "type": "journal", "authors": "Wang, L., Dong, Z., Cowan, T. et al.", "title": "The 2024 Asian–Australian Monsoon Year: Widespread Extremes with Notable Subseasonal Variability and Socioeconomic Impacts", "journal": "Journal of Meteorological Research, 40, 301–318", "doi": "https://doi.org/10.1007/s13351-026-5262-y"}, {"year": 2026, "type": "journal", "authors": "Alone, A., Srivastava, A., Rao, S.A. et al.", "title": "Seasonal forecasts of marine heat waves using Monsoon Mission Climate ForecaSt system", "journal": "Theoretical and Applied Climatology, 157, 274", "doi": "https://doi.org/10.1007/s00704-026-06218-7"}, {"year": 2026, "type": "journal", "authors": "Bhat, G. S., Jampana, Venkata, Pattabhi Rama Rao, E., Shiva Prasad, S., Kumar, Suresh, Praveen Kumar, B., Srinivasa Kumar, T., Sengupta, D., Ravichandran, M., Edson, J. B., Farrar, T. J., Rao Suryachandra, A., Maheshwar, Pradhan, Jayakumar, A., Anurose, T. J.", "title": "Year-long eddy covariance surface fluxes from a Bay of Bengal mooring compared with operational monsoon mission models", "journal": "Current Science, 130(5), 415–422", "doi": "https://doi.org/10.18520/cs/v130/i5/415-422"}, {"year": 2026, "type": "journal", "authors": "Nellipudi, N. R., Rao, S.A., Jain, D., Pillai, P.A., Srivastava, A., Pradhan, M.", "title": "Seasonal prediction of summer monsoon rainfall over homogeneous regions of India: evolution of monsoon mission coupled climate models", "journal": "Climate Dynamics, 64, 37", "doi": "https://doi.org/10.1007/s00382-025-08004-z"}, {"year": 2026, "type": "journal", "authors": "Srivastava, A., Martin, G.M., Pradhan, M., Rao, S.A. and Ineson, S.", "title": "The multi-year negative Indian Ocean Dipole of 2021–2022", "journal": "EGUsphere", "doi": "https://doi.org/10.5194/wcd-7-1-2026"}, {"year": 2025, "type": "journal", "authors": "Pradhan, M., Rao, S.A., Srivastava, A., Ratna, S.B.", "title": "Assessment of Deterministic and Probabilistic Seasonal Prediction Skill of the Indian Summer Monsoon and its Teleconnections", "journal": "CLIVAR Exchanges 84", "doi": "https://doi.org/10.36071/clivar.84.2025"}, {"year": 2025, "type": "journal", "authors": "Kiran, V.G., Rao, S.A., Pillai, P.A., Maurya, R.K.S., Srivastava, A., and Pradhan, M.", "title": "Evidence of the linkage between mesoscale eddy activity in the Bay of Bengal and Indian Summer Monsoon Rainfall", "journal": "Atmospheric Research, 108708", "doi": "https://doi.org/10.1016/j.atmosres.2025.108708"}, {"year": 2025, "type": "journal", "authors": "Suneeth, K. V., P. A. Pillai, S. A. Rao, D. Jain, M. Pradhan, and A. Srivastava", "title": "Assessment of Indian Summer Monsoon in Seasonal Hindcasts From Next-Generation GFDL and IITM Models", "journal": "International Journal of Climatology, e70068", "doi": "https://doi.org/10.1002/joc.70068"}, {"year": 2025, "type": "journal", "authors": "Pradhan, M., Rao, S.A., and Bhattacharya, A.", "title": "Modelling ocean diurnal cycle and its scale interaction to longer scale climatic variabilities", "journal": "Indian Journal of Geo-Marine Sciences, 53(05), 384–397", "doi": "https://doi.org/10.56042/ijms.v53i05.21671"}, {"year": 2025, "type": "journal", "authors": "Maurya, R.K.S., Pradhan, M., Rao, S.A., Jain, D., Srivastava, A., Pillai, P.A., Kiran, V.G., and Das, R.S.", "title": "Monsoon Low-Pressure Systems in Monsoon Mission Climate Forecast System Version 2", "journal": "International Journal of Climatology, e8891", "doi": "https://doi.org/10.1002/joc.8891"}, {"year": 2025, "type": "report", "authors": "Gill Martin, Pratibha Gautam, Hannah Ellis, Sarah Ineson, Richard Keane, Maheswar Pradhan, José M. Rodriguez, Ankur Srivastava", "title": "D2.2.10 (FY24-25) Understanding processes and identifying drivers of errors in the SASM simulation at a range of timescales", "journal": "January 2025"}, {"year": 2024, "type": "journal", "authors": "Dhage, P.M., Srivastava, A., Rao, S.A., Soni, A., and Pradhan, M.", "title": "Applicability of seasonal forecasts from dynamical models for reservoir management practices", "journal": "MAUSAM, 75(2), 559–572", "doi": "https://doi.org/10.54302/mausam.v75i2.6229"}, {"year": 2024, "type": "journal", "authors": "Jain, D., Rao, S. A., Dandi, R. A., Pillai, P. A., Srivastava, A., Pradhan, M., and Gangadharan, K. V.", "title": "Monsoon Mission Coupled Forecast System version 2.0: model description and Indian monsoon simulations", "journal": "Geoscientific Model Development, 17, 709–729", "doi": "https://doi.org/10.5194/gmd-17-709-2024"}, {"year": 2024, "type": "journal", "authors": "Pradhan, M., Rao, S.A. & Bhattacharya, A.", "title": "Towards a realistic MISO simulation: impact of rectification", "journal": "Climate Dynamics", "doi": "https://doi.org/10.1007/s00382-023-07053-6"}, {"year": 2024, "type": "report", "authors": "Maheswar Pradhan, Ankur Srivastava, Suryachandra A. Rao", "title": "Soil Moisture Feedback over Wet vs. Arid Regions of India", "journal": "Research activities in Earth system modeling, Working Group on Numerical Experimentation, Report No. 50, WCRP Report No. 12/2020, WMO, Geneva"}, {"year": 2024, "type": "report", "authors": "Ashish Alone, Ankur Srivastava, Maheswar Pradhan", "title": "Enhancing Extreme Rainfall Forecasting Through Machine Learning Techniques", "journal": "Research activities in Earth system modeling, Working Group on Numerical Experimentation, Report No. 50, WCRP Report No. 12/2020, WMO, Geneva"}, {"year": 2024, "type": "thesis", "authors": "Pradhan, M.", "title": "Improving Air-Sea Interaction in Coupled Models", "journal": "Ph.D Thesis, The Interdisciplinary Programme (IDP) in Climate Studies, Indian Institute of Technology Bombay, Mumbai, India", "pdf": "https://tropmet-my.sharepoint.com/:b:/g/personal/maheswar_tropmet_onmicrosoft_com/Ecwy0KX2nClDr89QUW4_G1oBJ_5ETmB_YvVUmeFsG7wVPQ?e=MR6Eqn"}, {"year": 2023, "type": "journal", "authors": "Das, R.S., Rao, S.A., Pillai, P.A. et al.", "title": "Role of south-west Indian orography in modulating large-scale monsoon circulation", "journal": "Theoretical and Applied Climatology, 154, 1277–1290", "doi": "https://doi.org/10.1007/s00704-023-04597-9"}, {"year": 2022, "type": "journal", "authors": "Pillai, P. A., Rao, S. A., V. Gangadharan, K., Pradhan, M., Srivastava, A., & Jain, D. K.", "title": "Impact of reduced ENSO variability and amplitude on ISMR prediction in the long-lead forecasts of monsoon mission CFS", "journal": "International Journal of Climatology, 42(16), 9166–9181", "doi": "https://doi.org/10.1002/joc.7809"}, {"year": 2022, "type": "journal", "authors": "Das, Renu S., Rao, Suryachandra A., Pillai, P.A., Srivastava, Ankur, Pradhan, M., Dandi, R.A.", "title": "Why coupled general circulation models overestimate the ENSO and Indian Summer Monsoon Rainfall (ISMR) relationship?", "journal": "Climate Dynamics, 1–17", "doi": "https://doi.org/10.1007/s00382-022-06253-w"}, {"year": 2022, "type": "journal", "authors": "Gade, S.V., Sreenivas, P., Rao, Suryachandra A., Srivastava, Ankur, Pradhan, M.", "title": "Impact of the Ensemble Kalman Filter based Coupled Data Assimilation System on Seasonal Prediction of Indian Summer Monsoon Rainfall", "journal": "Geophysical Research Letters, 49, e2021GL097184", "doi": "https://doi.org/10.1029/2021GL097184"}, {"year": 2022, "type": "journal", "authors": "Pradhan, M., Rao, S.A., Bhattacharya, A. and Balasubramanian, S.", "title": "Improvements in Diurnal Cycle and its Impact on Seasonal Mean by Incorporating COARE flux Algorithm in CFS", "journal": "Frontiers in Climate, 3, 792980", "doi": "https://doi.org/10.3389/fclim.2021.792980"}, {"year": 2021, "type": "journal", "authors": "Mohanty, M.R., Pradhan, M., Maurya, R.K.S. et al.", "title": "Evaluation of state-of-the-art GCMs in simulating Indian summer monsoon rainfall", "journal": "Meteorology and Atmospheric Physics, 133, 1429–1445", "doi": "https://doi.org/10.1007/s00703-021-00818-w"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Srivastava, A., Rao, S.A., Banerjee, D.S., Chatterjee, A., Francis, P.A., Sreejith, O.P., Gupta, M.D. and Prasad, V.S.", "title": "Are ocean-moored buoys redundant for prediction of Indian monsoon?", "journal": "Meteorology and Atmospheric Physics", "doi": "https://doi.org/10.1007/s00703-021-00792-3"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Rao, S. A., Doi, T., Pillai, P. A., Srivastava, A., & Behera, S.", "title": "Comparison of MMCFS and SINTEX-F2 for seasonal prediction of Indian summer monsoon rainfall", "journal": "International Journal of Climatology, 1–25", "doi": "https://doi.org/10.1002/joc.7169"}, {"year": 2021, "type": "journal", "authors": "Amat, H.B., Pradhan, M., Tejavath, C.T., Dey, Avijit, Rao, Suryachandra A., Sahai, A.K., Ashok, K.", "title": "Value addition to forecasting: towards Kharif rice crop predictability through local climate variations associated with Indo-Pacific climate drivers", "journal": "Theoretical and Applied Climatology, 144, 917–929", "doi": "https://doi.org/10.1007/s00704-021-03572-6"}, {"year": 2021, "type": "journal", "authors": "Pillai, P.A., Rao, Suryachandra A., Srivastava, Ankur, Dandi, R.A., Pradhan, M., Das, Renu S.", "title": "Impact of the tropical Pacific SST biases on the simulation and prediction of Indian summer monsoon rainfall in CFSv2, ECMWF-System4, and NMME models", "journal": "Climate Dynamics, 56, 1699–1715", "doi": "https://doi.org/10.1007/s00382-020-05555-1"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Rao, Suryachandra A., Srivastava, Ankur.", "title": "Factors responsible for consecutive deficit Indian monsoons during 2014 and 2015", "journal": "Theoretical and Applied Climatology, 143, 1473–1486", "doi": "https://doi.org/10.1007/s00704-020-03486-9"}, {"year": 2021, "type": "report", "authors": "US CLIVAR Workshop", "title": "Tropical Pacific Observing Needs to Advance Process Understanding and Representation in Models Workshop", "journal": "Workshop Report"}, {"year": 2020, "type": "journal", "authors": "Srivastava, A., Rao, S.A., Pradhan, M., Pillai, P.A. and Prasad, V.S.", "title": "Gain of one-month lead time in seasonal prediction of Indian summer monsoon prediction: comparison of initialization strategies", "journal": "Theoretical and Applied Climatology", "doi": "https://doi.org/10.1007/s00704-020-03470-3"}, {"year": 2019, "type": "journal", "authors": "Rao, S.A., Goswami, B.N., Sahai, A.K., Rajagopal, E.N., Mukhopadhyay, P., Rajeevan, M., Nayak, S., Rathore, L.S., Shenoi, S.S.C., Ramesh, K.J. and Nanjundiah, R.", "title": "Monsoon Mission: A targeted activity to improve monsoon prediction across scales", "journal": "Bulletin of the American Meteorological Society", "doi": "https://doi.org/10.1175/BAMS-D-17-0330.1"}, {"year": 2019, "type": "journal", "authors": "Krishna, R.P.M., Rao, S.A., Srivastava, A., Kottu, H.P., Pradhan, M., Pillai, P., Dandi, R.A. and Sabeerali, C.T.", "title": "Impact of convective parameterization on the seasonal prediction skill of Indian summer monsoon", "journal": "Climate Dynamics", "doi": "https://doi.org/10.1007/s00382-019-04921-y"}, {"year": 2019, "type": "journal", "authors": "Rao, S.A., Pillai, P.A., Pradhan, M. and Srivastava, A.", "title": "Seasonal prediction of Indian summer monsoon in India: The past, the present and the future", "journal": "MAUSAM, 70(2), 265–276"}, {"year": 2019, "type": "report", "authors": "Gill Martin, Ankur Srivastava, Susmitha Joseph, Rajib Chattopadhay, José Rodriguez, Michael Vellinga, Richard Levine, Sean Milton, Maheswar Pradhan, Suryachandra A. Rao", "title": "Progress report on common and differing characteristics between modelling systems, with priority for future process study", "journal": "WCSSP-India Deliverable D2.1.1, July 2019"}, {"year": 2018, "type": "journal", "authors": "Pillai, P.A., Rao, S.A., Ramu, D.A., Pradhan, M. and George, G.", "title": "Seasonal prediction skill of Indian summer monsoon rainfall in NMME models and monsoon mission CFSv2", "journal": "International Journal of Climatology, 38, e847–e861", "doi": "https://doi.org/10.1002/joc.5413"}, {"year": 2017, "type": "journal", "authors": "Srivastava, A., Pradhan, M., Goswami, B.N. and Rao, S.A.", "title": "Regime shift of Indian summer monsoon rainfall to a persistent arid state: external forcing versus internal variability", "journal": "Meteorology and Atmospheric Physics, 131(2), 211–224", "doi": "https://doi.org/10.1007/s00703-017-0565-2"}, {"year": 2017, "type": "journal", "authors": "Pradhan, M., Rao, A.S., Srivastava, A., Dakate, A., Salunke, K. and Shameera, K.S.", "title": "Prediction of Indian summer-monsoon onset variability: A season in advance", "journal": "Scientific Reports, 7(1), 14229", "doi": "https://doi.org/10.1038/s41598-017-12594-y"}, {"year": 2017, "type": "journal", "authors": "Srivastava, A., Rao, S.A., Rao, D.N., George, G. and Pradhan, M.", "title": "Structure, characteristics, and simulation of monsoon low-pressure systems in CFS v2 coupled model", "journal": "Journal of Geophysical Research: Oceans, 122(8), 6394–6415", "doi": "https://doi.org/10.1002/2016JC012322"}, {"year": 2017, "type": "journal", "authors": "Pradhan, M., Yadav, R.K., Ramu Dandi, A., Srivastava, A., Phani, M.K. and Rao, S.A.", "title": "Shift in MONSOON–SST teleconnections in the tropical Indian Ocean and ENSEMBLES climate models' fidelity in its simulation", "journal": "International Journal of Climatology, 37(5), 2280–2294", "doi": "https://doi.org/10.1002/joc.4841"}, {"year": 2017, "type": "journal", "authors": "Ramu, D.A., Rao, S.A., Pillai, P.A., Pradhan, M., George, G., Rao, D.N., Mahapatra, S., Pai, D.S. and Rajeevan, M.", "title": "Prediction of seasonal summer monsoon rainfall over homogenous regions of India using dynamical prediction system", "journal": "Journal of Hydrology, 546, 103–112", "doi": "https://doi.org/10.1016/j.jhydrol.2017.01.010"}, {"year": 2017, "type": "journal", "authors": "Pai, D.S., Rao, A.S., Senroy, S., Pradhan, M., Pillai, P.A. and Rajeevan, M.", "title": "Performance of the operational and experimental long-range forecasts for the 2015 southwest monsoon rainfall", "journal": "Current Science, 112, 68–75", "doi": "https://doi.org/10.18520/cs/v112/i01/68-75"}, {"year": 2017, "type": "report", "authors": "D.S. Pai, O. P. Sreejith, A. Suryachandra Rao, Arti Bandgar, Kailas Sonawane, Madhuri Musale, Ankur Srivastava, Maheswar Pradhan, Gibies George and Ashish Dhakate", "title": "Operational and experimental long-range forecasts, Monsoon 2016", "journal": "Report"}, {"year": 2015, "type": "report", "authors": "Mujumdar, M., Gnanaseelan, C. and Rajeevan, M.", "title": "A Research Report on the 2015 Southwest Monsoon", "journal": "ESSO/IITM/SERP/SR/02 (2015)/185", "pdf": "http://www.tropmet.res.in/"}]; /* fallback; the live site reads assets/data/publications.json */
+const TALKS = [
+ [2024,'Modeling ocean diurnal cycle and its scale interaction to longer-scale climate variabilities','World Ocean Science Congress · Chennai'],
+ [2024,'Ocean diurnal cycle and its rectification into longer timescales','OceanPredict Symposium · Paris'],
+ [2023,'Improving thermodynamic air–sea interaction in coupled models','WCRP Open Science Conference · Kigali'],
+ [2022,'Improvements in the tropical diurnal cycle with the COARE flux algorithm in CFSv2','WMO International Workshop on Monsoons · New Delhi'],
+ [2021,'Importance of moored buoy observations towards monsoon prediction','US CLIVAR workshop']];
+const CAREER = [
+ ['B.Tech, Instrumentation & Electronics','CET Bhubaneswar (BPUT) · GPA 8.56',2007,2011,'edu','2007–2011'],
+ ['Trainee Scientist','Centre for Advanced Training, IITM',2012,2014,'','2012–2013'],
+ ['Scientist B','IITM Pune',2014,2017,'','2014–2016'],
+ ['Scientist C','IITM Pune',2017,2021,'','2017–2020'],
+ ['PhD, Climate Studies','IIT Bombay · GPA 9.57',2018,2024,'edu','2018–2024'],
+ ['Scientist D','IITM Pune',2021,2025.2,'','2021–Mar 2025'],
+ ['Scientist E','IITM Pune',2025.2,2027,'now','2025–']];
+(async () => {
+let PUBS = EMBEDDED_PUBS;
+try { const r = await fetch('assets/data/publications.json', {cache:'no-cache'}); if (r.ok) { const d = await r.json(); if (Array.isArray(d) && d.length) PUBS = d; } } catch {}
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+$('yr').textContent = new Date().getFullYear();
+
+// menu
+const menu = $('menu'), nav = $('nav');
+menu.addEventListener('click', () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); });
+nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
+
+// talks
+$('talklist').innerHTML = TALKS.map(([y,t,w]) => `<div class="talk"><b>${y}</b><p>${esc(t)}<small>${esc(w)}</small></p></div>`).join('');
+
+// career timeline
+const Y0 = 2007, Y1 = 2027, pct = y => (y - Y0) / (Y1 - Y0) * 100;
+$('tl').innerHTML = `<div class="axis"><div></div><div class="ticks">${[2008,2012,2016,2020,2024].map(y=>`<span style="left:${pct(y)}%">${y}</span>`).join('')}</div></div>` +
+ CAREER.map(([t,p,a,b,k,lab]) => `<div class="row"><div><b>${esc(t)}</b><span>${esc(p)}<em> · ${k==='now'?'since March 2025':lab}</em></span></div><div class="track"><div class="bar ${k}" style="left:${pct(a)}%;width:${pct(b)-pct(a)}%" title="${lab}">${lab}</div></div></div>`).join('');
+
+// publications
+const pubs = PUBS.filter(p => p && p.title && +p.year).map(p => ({...p, year:+p.year})).sort((a,b)=>b.year-a.year);
+$('pubN').textContent = pubs.length;
+$('yrsN').textContent = new Date().getFullYear() - 2012;
+$('talkN').textContent = TALKS.length;
+$('stuN').textContent = document.querySelectorAll('#students li').length;
+{
+  const reel = $('reel'), go = d => reel.scrollBy({left: d*reel.clientWidth*0.8, behavior:'smooth'});
+  $('prev').addEventListener('click', () => go(-1)); $('next').addEventListener('click', () => go(1));
+  reel.addEventListener('keydown', e => { if (e.key==='ArrowLeft') go(-1); if (e.key==='ArrowRight') go(1); });
+}
+let yr = null, type = 'all', showAll = false;
+const counts = {}; pubs.forEach(p => counts[p.year] = (counts[p.year]||0)+1);
+const yrs = []; for (let y = Math.min(...pubs.map(p=>p.year)); y <= Math.max(...pubs.map(p=>p.year)); y++) yrs.push(y);
+const maxC = Math.max(...Object.values(counts));
+$('years').innerHTML = yrs.map(y => `<button data-y="${y}" aria-pressed="false" aria-label="${y}: ${counts[y]||0} publications"><i style="height:${(counts[y]||0)/maxC*62+2}px"></i>${String(y).slice(2)}</button>`).join('');
+$('years').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; yr = yr === +b.dataset.y ? null : +b.dataset.y; showAll = true; render(); });
+document.querySelectorAll('.chip[data-t]').forEach(b => b.addEventListener('click', () => { type = b.dataset.t; render(); }));
+$('q').addEventListener('input', () => { showAll = true; render(); });
+$('more').addEventListener('click', () => { showAll = true; render(); });
+const url = p => { const r = p.doi || p.pdf || ''; if (!r) return ''; const c = /^https?:\/\//i.test(r) ? r : 'https://doi.org/' + r; try { const u = new URL(c); return /^https?:$/.test(u.protocol) ? u.href : ''; } catch { return ''; } };
+const hl = (s, q) => { const e = esc(s); if (!q) return e; const i = e.toLowerCase().indexOf(esc(q).toLowerCase()); return i < 0 ? e : e.slice(0,i) + '<mark>' + e.slice(i, i+esc(q).length) + '</mark>' + e.slice(i+esc(q).length); };
+function render() {
+  const q = $('q').value.trim().toLowerCase();
+  document.querySelectorAll('#years button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.y === yr));
+  document.querySelectorAll('.chip[data-t]').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === type));
+  const f = pubs.filter(p => (yr === null || p.year === yr) && (type === 'all' || p.type === type || (type==='report' && p.type==='thesis')) && `${p.title} ${p.journal} ${p.authors}`.toLowerCase().includes(q));
+  const shown = showAll ? f : f.slice(0, 8);
+  $('count').textContent = f.length ? `Showing ${shown.length} of ${f.length}${yr ? ' from ' + yr : ''}` : 'No publications match. Try another word or year.';
+  $('plist').innerHTML = shown.map(p => { const u = url(p);
+    return `<li><span class="y">${p.year}</span><div><h3>${u ? `<a href="${esc(u)}">${hl(p.title,q)} ↗</a>` : hl(p.title,q)}${p.latest ? '<span class="badge">Latest</span>' : ''}${p.type && p.type !== 'journal' ? `<span class="badge t">${esc(p.type[0].toUpperCase()+p.type.slice(1))}</span>` : ''}</h3><div class="j">${hl(p.journal||'',q)}</div><div class="au">${hl(p.authors||'',q)}</div></div></li>`; }).join('');
+  $('more').hidden = showAll || f.length <= 8;
+  $('more').textContent = `Show all ${f.length}`;
+}
+render();
+addEventListener('claude:export', e => e.detail.setRows('#plist', pubs.map(p => ({Year:p.year, Title:p.title, Venue:p.journal||'', Authors:p.authors||'', Link:url(p)}))));
+
+// diurnal sketch
+{
+  const s = $('diurnal'), W = 520, H = 260, L = 44, R = 500, T = 24, B = 210;
+  const x = h => L + h/24*(R-L), f = h => { const d = Math.max(0, Math.sin(Math.PI*(h-8)/10)); return h < 8 ? 0.1*(1-h/8) : h<18 ? d : 0.1+0.0*h - 0 + Math.max(0, d) ; };
+  const temp = h => { // warming 8am-3pm, slow cool overnight
+    const peak = 15; if (h < 7) return 0.15*Math.exp(-(h+24-peak)/5); if (h <= peak) return Math.pow(Math.sin(Math.PI/2*(h-7)/(peak-7)),1.6); return Math.exp(-(h-peak)/3.2); };
+  let d = ''; for (let h = 0; h <= 24; h += .25) d += (h?'L':'M') + x(h).toFixed(1) + ' ' + (B - temp(h)*(B-T-20)).toFixed(1);
+  const ticks = [0,6,12,18,24].map(h => `<text x="${x(h)}" y="${B+24}" text-anchor="middle">${String(h).padStart(2,'0')}:00</text>`).join('');
+  s.innerHTML = `<defs><linearGradient id="g" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff7a5c" stop-opacity=".55"/><stop offset="1" stop-color="#ff7a5c" stop-opacity="0"/></linearGradient></defs>
+  <rect x="${x(6)}" y="${T-10}" width="${x(18.5)-x(6)}" height="${B-T+10}" fill="#ffffff" opacity=".05" rx="6"/>
+  <circle cx="${x(12.5)}" cy="${T+4}" r="10" fill="#ffd27a"/>
+  <path d="${d}L${R} ${B}L${L} ${B}Z" fill="url(#g)"/><path id="sst" d="${d}" fill="none" stroke="#ff7a5c" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="${L}" x2="${R}" y1="${B}" y2="${B}" stroke="#ffffff40"/>
+  <g fill="#9fc0d8" font-size="13" font-family="Source Sans 3,sans-serif">${ticks}<text x="${x(15)+8}" y="${T+28}" fill="#fff">afternoon peak</text><text x="${x(12.5)+16}" y="${T+8}">sun</text><text x="${L}" y="${T+4}">SST</text></g>
+  <circle id="dot" r="6" fill="#fff"/>`;
+  const dot = s.querySelector('#dot'), path = s.querySelector('#sst'), len = path.getTotalLength();
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let t0 = performance.now();
+  const step = now => { const k = ((now - t0) / 9000) % 1; const p = path.getPointAtLength(len*k); dot.setAttribute('cx', p.x); dot.setAttribute('cy', p.y); if (!still) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+}
+
+// hero monsoon map
+{
+  const cv = $('sky'), ctx = cv.getContext('2d');
+  const LON0 = 38, LON1 = 100, LAT0 = -16, LAT1 = 32;
+  const LAND = [
+   [[38,32],[38,-16],[39.5,-10],[39.2,-6],[40.2,-3],[42,-1],[46,2],[49,6],[51.2,10.5],[51.3,11.8],[48,11.3],[44,10.5],[43.3,11.8],[42.7,13],[41,15],[39,18],[37,22]],
+   [[43.2,12.8],[45,13],[48.5,14],[52,16],[55.2,17.5],[56.8,18.8],[57.8,20],[59.8,22.4],[58.5,23.6],[56.4,24.8],[56.3,26.2],[54,24.2],[51.6,24.5],[50.8,26],[49,27.6],[48,30],[48,32],[38,32],[38,22],[39.5,19.5],[41.5,16],[42.6,14.2]],
+   [[57,32],[57.3,27],[59,25.4],[61.6,25.2],[66.5,25.4],[67.4,24],[68.5,23.4],[70,22.6],[70.4,21],[72.6,21.2],[72.8,19],[73.4,16.5],[74.6,13.5],[75.6,11.3],[76.3,9.6],[77.5,8.1],[78.2,8.9],[79.3,9.6],[79.8,11],[80.3,13.2],[80.1,15.4],[81.2,16.3],[82.3,16.6],[83.4,17.7],[85,19.3],[86.9,20.8],[87.5,21.8],[88.6,21.6],[90.4,22],[91.8,22.3],[92.4,20.6],[93.6,19.4],[94.3,16.4],[95.3,15.8],[97.6,16.5],[97.8,14],[98.6,10],[98.4,8],[100,6.5],[100,32]],
+   [[79.9,9.8],[81.2,8.6],[81.9,7.3],[81.4,6.2],[80.3,5.95],[79.8,7.2]],
+   [[44.3,-25],[47.3,-25],[49.3,-17],[50.4,-15.5],[49.4,-12],[48.6,-13.6],[46.4,-15.9],[44.3,-17],[43.3,-22]]
+  ];
+  const SST = (lo, la) => { // stylised June SST, deg C
+    let t = 29.5 - 0.022*(la-8)**2;
+    t -= 4.5*Math.exp(-(((lo-52)/4.5)**2 + ((la-10)/6)**2)); // Somali/Oman upwelling
+    t += 0.8*Math.exp(-(((lo-88)/8)**2 + ((la-14)/6)**2));    // warm Bay of Bengal
+    t += 0.5*Math.exp(-(((lo-90)/12)**2 + ((la-0)/5)**2));     // equatorial warm pool
+    return t; };
+  const ramp = [[35,92,160],[70,150,205],[150,205,225],[245,225,160],[238,150,90],[205,70,45]];
+  const col = t => { let k = Math.min(.999, Math.max(0, (t-23.5)/7.5))*(ramp.length-1), i = Math.floor(k), f = k-i, a = ramp[i], b = ramp[i+1]; return a.map((v,j)=>Math.round(v+(b[j]-v)*f)); };
+  const wind = (lo, la) => {
+    const s = 1/(1+Math.exp((la+1)/2));            // southern-hemisphere weight
+    const jet = Math.exp(-(((la-12)/5)**2));
+    let u = -6*s + (1-s)*(3 + 9*jet);
+    let v = 3*s + 10*Math.exp(-(((lo-46)/5)**2))*(la<12 ? 1 : Math.exp(-(((la-12)/3)**2)));
+    v += (1-s)*2.5*Math.exp(-(((lo-90)/6)**2))*(la>8?1:0);  // recurving over the Bay
+    if (la > 20) { u *= .5; }
+    return [u, v]; };
+  let W, H, field, P = [];
+  const toX = lo => (lo-LON0)/(LON1-LON0)*W, toY = la => (LAT1-la)/(LAT1-LAT0)*H;
+  const landPath = () => { const p = new Path2D(); LAND.forEach(poly => { poly.forEach(([lo,la],i) => i ? p.lineTo(toX(lo),toY(la)) : p.moveTo(toX(lo),toY(la))); p.closePath(); }); return p; };
+  let land;
+  function build() {
+    const r = cv.getBoundingClientRect(), dpr = Math.min(2, devicePixelRatio||1);
+    W = cv.width = Math.round(r.width*dpr); H = cv.height = Math.round(r.height*dpr);
+    const gw = 124, gh = 96, off = document.createElement('canvas'); off.width = gw; off.height = gh;
+    const oc = off.getContext('2d'), img = oc.createImageData(gw, gh);
+    for (let j=0;j<gh;j++) for (let i=0;i<gw;i++) { const c = col(SST(LON0+(i+.5)/gw*(LON1-LON0), LAT1-(j+.5)/gh*(LAT1-LAT0))), o=(j*gw+i)*4; img.data[o]=c[0];img.data[o+1]=c[1];img.data[o+2]=c[2];img.data[o+3]=255; }
+    oc.putImageData(img,0,0);
+    field = document.createElement('canvas'); field.width = W; field.height = H;
+    const fc = field.getContext('2d'); fc.imageSmoothingEnabled = true; fc.drawImage(off,0,0,W,H);
+    land = landPath();
+    fc.fillStyle = '#e9e3d0'; fc.fill(land); fc.strokeStyle = '#ffffffaa'; fc.lineWidth = 1.2*dpr; fc.stroke(land);
+    fc.fillStyle = '#0c1c2b'; fc.font = `700 ${13*dpr}px Archivo, sans-serif`; fc.textAlign='center';
+    fc.fillText('INDIA', toX(78.5), toY(21));
+    fc.fillStyle = '#ffffffdd'; fc.font = `600 ${12*dpr}px 'Source Sans 3', sans-serif`;
+    fc.fillText('Arabian Sea', toX(64), toY(15)); fc.fillText('Bay of Bengal', toX(88.5), toY(15.5)); fc.fillText('Indian Ocean', toX(72), toY(-8));
+    fc.fillStyle = '#0c1c2b99'; fc.fillText('Africa', toX(41.5), toY(4)); fc.fillText('Arabia', toX(47), toY(22));
+    P = Array.from({length: Math.round(W*H/2600/dpr)}, spawn);
+    ctx.drawImage(field,0,0);
+  }
+  function spawn() { return {lo: LON0+Math.random()*(LON1-LON0), la: LAT0+Math.random()*(LAT1-LAT0), age: Math.random()*80|0}; }
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let trail;
+  function frame() {
+    if (!field) { if (!still) requestAnimationFrame(frame); return; }
+    if (!trail) { trail = document.createElement('canvas'); }
+    if (trail.width !== W || trail.height !== H) { trail.width = W; trail.height = H; }
+    const tc = trail.getContext('2d');
+    tc.globalCompositeOperation = 'destination-in'; tc.fillStyle = 'rgba(0,0,0,.95)'; tc.fillRect(0,0,W,H);
+    tc.globalCompositeOperation = 'source-over'; tc.strokeStyle = 'rgba(255,255,255,.95)'; tc.lineWidth = Math.max(1.5, W/420); tc.lineCap='round';
+    tc.beginPath();
+    for (const p of P) {
+      const [u,v] = wind(p.lo,p.la), k = .018;
+      const x0 = toX(p.lo), y0 = toY(p.la);
+      p.lo += u*k; p.la += v*k; p.age++;
+      const x1 = toX(p.lo), y1 = toY(p.la);
+      if (p.age > 90 || p.lo < LON0 || p.lo > LON1 || p.la < LAT0 || p.la > LAT1 || ctx.isPointInPath(land, x1, y1) && p.la > 24) { Object.assign(p, spawn(), {age:0}); continue; }
+      tc.moveTo(x0,y0); tc.lineTo(x1,y1);
+    }
+    tc.stroke();
+    ctx.drawImage(field,0,0); ctx.drawImage(trail,0,0);
+    if (!still && visible) requestAnimationFrame(frame);
+  }
+  let visible = true;
+  const io = new IntersectionObserver(es => { const was = visible; visible = es[0].isIntersecting; if (visible && !was && !still) requestAnimationFrame(frame); });
+  io.observe(cv);
+  const ro = new ResizeObserver(() => { build(); if (still) { for (let i=0;i<40;i++) frame(); } });
+  ro.observe(cv);
+  if (!still) requestAnimationFrame(frame);
+}
+}
+})();
+</script>
+</body>
+</html>

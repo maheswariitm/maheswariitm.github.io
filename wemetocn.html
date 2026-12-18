@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WeMetOcn · Air–sea interaction lab</title>
+<meta name="claude:search" content="A research group page for a lab working on improving air–sea interaction in climate models. Visitors read the lab's focus areas, browse member cards that open into full profiles, and see the group's joint publications. It opens with an animated diagram of heat, moisture and momentum moving between ocean and atmosphere, in deep sea blue with a warm red accent. Similar to a university lab or team page.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a29);--soft:light-dark(#eaf3f9,#0c2537);--ink:light-dark(#0c1c2b,#e7eff5);--mute:light-dark(#4d6274,#9db3c4);--line:light-dark(#d3e2ec,#1f3c52);--sea:light-dark(#0a5c8c,#5fb0e0);--deep:#08385a;--hot:light-dark(#d4402a,#ff7a5c);--card:light-dark(#ffffff,#0e2a3e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Source Sans 3',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(30px,4vw,46px);font-weight:600}h3{font-size:20px;font-weight:600}
+a{color:var(--sea)}.wrap{max-width:1240px;margin:auto;padding-inline:clamp(16px,4vw,40px)}
+section{padding-block:clamp(56px,8vw,104px)}html{scroll-padding-top:72px;scroll-behavior:smooth}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit;font-size:16px;cursor:pointer}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.kick{color:var(--hot)!important;font-weight:700;font-size:15px;margin:0 0 10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(10px);color:#fff}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 18px Archivo,sans-serif;margin-right:auto}
+.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#fff;color:var(--deep);font-style:normal;font-size:15px}
+nav.links{display:flex;gap:4px;overflow-x:auto}
+nav.links a{color:#d6e7f3;text-decoration:none;font-size:15px;padding:10px;border-radius:8px;white-space:nowrap}
+nav.links a:hover{color:#fff;background:#ffffff14}
+nav.links a.home{border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14px;margin-left:6px}
+@media(max-width:640px){nav.links a:not(.home){display:none}}
+</style>
+<header><div class="wrap">
+<a class="brand" href="#top"><i>W</i>WeMetOcn</a>
+<nav class="links" aria-label="Main"><a href="#focus">Focus</a><a href="#members">Members</a><a href="#papers">Publications</a><a href="#join">Join</a><a class="home" href="index.html">← Maheswar Pradhan</a></nav>
+</div></header>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(80vh,680px);padding-block:48px}
+.hero .tag{color:#bcd6e8;font-size:19px;margin:0}
+.hero h1{font-size:clamp(44px,6.5vw,84px);font-weight:700;margin:8px 0 18px}
+.hero .lede{font-size:20px;color:#e3eef6;max-width:32em;margin:0 0 28px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn.pri{background:#fff;color:var(--deep);border-color:#fff}
+.flux{border-radius:18px;overflow:hidden;background:linear-gradient(#0d4a73 0 52%,#062c47 52%)}
+.flux svg{display:block;width:100%;height:auto}
+.flux .arr{animation:rise 3.2s ease-in-out infinite}
+.flux .arr.d{animation-delay:-1.1s}.flux .arr.m{animation-name:drift}
+@keyframes rise{0%{transform:translateY(16px);opacity:0}30%,70%{opacity:1}100%{transform:translateY(-22px);opacity:0}}
+@keyframes drift{0%{transform:translateX(-24px);opacity:0}30%,70%{opacity:1}100%{transform:translateX(30px);opacity:0}}
+.flux .wave{animation:wave 6s linear infinite}
+@keyframes wave{to{transform:translateX(-120px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+<div>
+<p class="tag">Research group · Monsoon Mission, IITM Pune</p>
+<h1>WeMetOcn</h1>
+<p class="lede">We work on improving air–sea interaction in climate models: how heat, moisture and momentum cross the ocean surface, and how representing that exchange better sharpens monsoon simulations and forecasts.</p>
+<div class="ctas"><a class="btn pri" href="#members">Meet the team</a><a class="btn" href="#focus">What we study</a></div>
+</div>
+<figure class="flux" style="margin:0"><svg viewBox="0 0 600 420" role="img" aria-label="Diagram of the ocean surface with arrows: heat and moisture rising from the sea into the air, sunlight coming down, and wind pushing along the surface">
+<defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="context-stroke"/></marker>
+<clipPath id="cp"><rect width="600" height="420"/></clipPath></defs>
+<g clip-path="url(#cp)">
+<circle cx="556" cy="54" r="26" fill="#ffd27a"/>
+<g stroke="#ffd27a" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M546 90 538 160" marker-end="url(#ah)"/><path d="M570 90 568 160" marker-end="url(#ah)"/></g>
+<g fill="#fff" opacity=".9"><ellipse cx="130" cy="62" rx="60" ry="22"/><ellipse cx="175" cy="50" rx="40" ry="24"/><ellipse cx="90" cy="56" rx="34" ry="18"/></g>
+<path class="wave" d="M0 218 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 V420 H0Z" fill="#0b4f7c"/>
+<path class="wave" d="M0 218 q30 -14 60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0 t60 0" fill="none" stroke="#9fd0f0" stroke-width="2.5"/>
+<path d="M0 330 H600" stroke="#9fd0f0" stroke-dasharray="6 8" opacity=".5"/>
+<g stroke-width="5" stroke-linecap="round" fill="none">
+<path class="arr" d="M100 200 V130" stroke="#ff7a5c" marker-end="url(#ah)"/>
+<path class="arr d" d="M140 200 V140" stroke="#ff7a5c" marker-end="url(#ah)"/>
+<path class="arr" d="M250 200 V126" stroke="#8fd3ff" marker-end="url(#ah)" style="animation-delay:-.6s"/>
+<path class="arr d" d="M290 200 V136" stroke="#8fd3ff" marker-end="url(#ah)" style="animation-delay:-2s"/>
+<path class="arr m" d="M370 196 H450" stroke="#e7eff5" marker-end="url(#ah)"/>
+<path class="arr m" d="M390 176 H470" stroke="#e7eff5" marker-end="url(#ah)" style="animation-delay:-1.6s"/>
+</g>
+<g font-family="Source Sans 3,sans-serif" font-size="17" font-weight="600" fill="#fff">
+<text x="160" y="160">Heat</text><text x="308" y="160">Moisture</text><text x="362" y="128">Momentum</text><text x="362" y="148" font-size="14" fill="#bcd6e8" font-weight="400">wind stress</text>
+<text x="24" y="122" fill="#bcd6e8" font-size="14" font-weight="400" transform="rotate(-90 24 122)">ATMOSPHERE</text>
+<text x="24" y="262" fill="#bcd6e8" font-size="15" font-weight="400">Sea surface temperature and its daily cycle</text>
+<text x="24" y="318" fill="#bcd6e8" font-size="14" font-weight="400">Ocean mixed layer</text>
+<text x="24" y="392" fill="#7fa9c7" font-size="14" font-weight="400">Bulk flux algorithms turn wind, temperature and humidity into these exchanges</text>
+</g></g></svg></figure>
+</div></section>
+
+<style>
+.focus .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.area{background:var(--soft);border-radius:16px;padding:24px}
+.area b{display:block;font:700 15px 'Source Sans 3',sans-serif;color:var(--hot);margin-bottom:8px}
+.area p{margin:8px 0 0;color:var(--mute);font-size:16px}
+@media(max-width:900px){.focus .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.focus .grid{grid-template-columns:1fr}}
+</style>
+<section class="focus" id="focus"><div class="wrap">
+<p class="kick">Our focus</p>
+<h2>Getting the ocean surface right in climate models</h2>
+<div class="grid">
+<article class="area"><b>Bulk flux algorithms</b><h3>How models compute surface fluxes</h3><p>Testing and improving the parameterizations, such as COARE, that convert winds, temperature and humidity into heat and momentum fluxes.</p></article>
+<article class="area"><b>Observations</b><h3>Direct flux measurements</h3><p>Using direct and buoy-based measurements over the Arabian Sea and Bay of Bengal to quantify flux uncertainty and benchmark algorithms.</p></article>
+<article class="area"><b>Ocean diurnal cycle</b><h3>The ocean’s daily rhythm</h3><p>Representing daily sea-surface temperature swings and how they feed back on convection and longer timescales.</p></article>
+<article class="area"><b>Coupled models</b><h3>CFSv2 and MMCFSv2</h3><p>Bringing improved air–sea coupling into India’s Monsoon Mission forecast systems and measuring the effect on biases.</p></article>
+<article class="area"><b>Prediction</b><h3>Monsoon forecasts</h3><p>Tracing how better surface exchange changes the simulation and seasonal prediction of the Indian summer monsoon.</p></article>
+<article class="area"><b>Data assimilation</b><h3>Coupled initialization</h3><p>How ocean and air–sea observations, through coupled assimilation and observing system experiments, improve forecast starting points.</p></article>
+</div>
+</div></section>
+
+<style>
+.members{background:var(--soft)}
+.members .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.members .head p{color:var(--mute);margin:0;max-width:38ch}
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.person{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px;transition:transform .15s,box-shadow .15s}
+.person:hover{transform:translateY(-3px);box-shadow:0 14px 34px #0a3a5c22}
+.person:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.av{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;display:grid;place-items:center;font:700 28px Archivo,sans-serif;color:#fff}
+.person h3{font-size:19px}
+.role{display:inline-block;font-size:14px;font-weight:700;border-radius:999px;padding:2px 10px;margin-top:6px;background:var(--soft);color:var(--sea)}
+.role.pi{background:var(--hot);color:#fff}
+.person p{margin:0;color:var(--mute);font-size:15px}
+.person .more{margin-top:auto;font-weight:600;color:var(--sea);font-size:15px}
+</style>
+<section class="members" id="members"><div class="wrap">
+<div class="head"><div><p class="kick">People</p><h2>Meet the members</h2></div><p>Select a member to see their full profile, links and publications with the group.</p></div>
+<div class="team" id="team"></div>
+</div></section>
+
+<style>
+dialog{border:0;border-radius:20px;padding:0;width:min(720px,calc(100% - 24px));max-height:calc(100dvh - 32px);background:var(--bg);color:var(--ink);box-shadow:0 30px 90px #0007}
+dialog::backdrop{background:#04182899;backdrop-filter:blur(3px)}
+.dtop{background:var(--deep);color:#fff;padding:26px;display:flex;gap:20px;align-items:center;position:relative}
+.dtop .av{width:104px;height:104px;font-size:34px;border:3px solid #ffffff55}
+.dtop h3{font-size:26px}.dtop .r{color:#bcd6e8;margin-top:4px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:1.5px solid #ffffff55;background:none;color:#fff;font-size:22px;cursor:pointer}
+.dbody{padding:24px 26px 28px;display:grid;gap:20px}
+.dbody h4{margin:0 0 6px;font:700 14px 'Source Sans 3',sans-serif;color:var(--hot)}
+.dbody p{margin:0}
+.dbody .empty{color:var(--mute);font-style:italic}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:14px;font-weight:600;background:var(--soft);border-radius:999px;padding:3px 11px}
+.dlinks{display:flex;flex-wrap:wrap;gap:8px}.dlinks a{font-size:15px;font-weight:600;border:1.5px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none}
+.dbody ol{margin:0;padding-left:1.2em;display:grid;gap:8px}.dbody li{font-size:16px}.dbody li small{display:block;color:var(--mute)}
+@media(max-width:520px){.dtop{flex-direction:column;align-items:flex-start}}
+</style>
+<dialog id="dlg" aria-labelledby="dname"><div id="dcontent"></div></dialog>
+
+<style>
+.papers .head{margin-bottom:28px}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.plist li{background:var(--soft);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:3.5em minmax(0,1fr);gap:14px}
+.plist .y{font:700 17px Archivo,sans-serif;color:var(--sea)}
+.plist h3{font-size:18px;line-height:1.3}.plist h3 a{color:var(--ink);text-decoration:none}.plist h3 a:hover{color:var(--sea);text-decoration:underline}
+.plist .j{font-style:italic;font-size:15px;margin-top:4px}.plist .au{font-size:14px;color:var(--mute);margin-top:2px}
+.plist .au b{color:var(--ink)}
+@media(max-width:560px){.plist li{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="papers" id="papers"><div class="wrap">
+<div class="head"><p class="kick">Publications</p><h2>Work from the group</h2><p style="color:var(--mute)">Papers co-authored by group members on air–sea interaction and coupled modelling. Member names are in bold.</p></div>
+<ol class="plist" id="plist"></ol>
+</div></section>
+
+<style>
+.join{background:var(--deep);color:#e3eef6}
+.join .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.join .kick{color:#ff8f73!important}.join p{color:#c8dcea}
+.join .card{background:#ffffff12;border-radius:16px;padding:24px}
+.join .card a{color:#fff;font-weight:600;display:block;padding:5px 0}
+.join .btn{background:#fff;color:var(--deep);border-color:#fff;margin-top:8px}
+footer{background:#052a44;color:#9fc0d8;font-size:15px;padding-block:24px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}footer a{color:#d6e7f3}
+@media(max-width:800px){.join .wrap{grid-template-columns:1fr}}
+</style>
+<section class="join" id="join"><div class="wrap">
+<div><p class="kick">Join us</p><h2>Interested in air–sea interaction?</h2><p>We welcome enquiries from MSc and MTech students looking for dissertation projects, and from researchers interested in collaborating on flux observations, coupled modelling or monsoon prediction.</p><a class="btn" href="mailto:maheswar@tropmet.res.in">Email the group lead</a></div>
+<div class="card"><h3>WeMetOcn</h3><p>Monsoon Mission Group, Indian Institute of Tropical Meteorology<br>Dr. Homi Bhabha Road, Pashan, Pune 411008</p><a href="mailto:maheswar@tropmet.res.in">maheswar@tropmet.res.in</a><a href="index.html">Dr. Maheswar Pradhan’s homepage →</a></div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> WeMetOcn · IITM Pune</span><a href="#top">Back to top ↑</a></div></footer>
+
+<script>
+/* ===== Edit member details here =====
+   Each member: name, role, pi (true only for the lead), photo (image URL or data URI, "" for initials),
+   focus (one line), bio, education, interests (list), email, links (list of {label, url}),
+   match (spellings of the name as they appear in author lists, used to find their publications). */
+const MEMBERS = [
+  { name: 'Dr. Maheswar Pradhan', role: 'Group lead · Scientist E', pi: true, photo: 'assets/images/site/portrait.jpg',
+    focus: 'Air–sea fluxes, ocean diurnal cycle and seasonal monsoon prediction with coupled models.',
+    bio: 'Leads WeMetOcn within the Monsoon Mission Group at IITM. Part of the core team that developed MMCFSv2, and works on turbulent flux parameterization, coupled data assimilation and operational seasonal forecasting with IMD.',
+    education: 'PhD, Climate Studies, IIT Bombay (2024) · B.Tech, Instrumentation & Electronics, CET Bhubaneswar',
+    interests: ['Air–sea fluxes', 'COARE algorithm', 'Ocean diurnal cycle', 'MMCFSv2', 'Seasonal prediction'],
+    email: 'maheswar@tropmet.res.in',
+    links: [{label:'Homepage', url:'index.html'}, {label:'Google Scholar', url:'https://scholar.google.co.in/citations?hl=en&user=F-kWc3IAAAAJ'}, {label:'ORCID', url:'https://orcid.org/0000-0003-4291-6431'}],
+    match: ['Pradhan'] },
+  { name: 'Dr. Shubhika Goel', role: 'Research Associate', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Goel'] },
+  { name: 'Dr. Sachin Budakoti', role: 'Project Scientist', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Budakoti'] },
+  { name: 'Dr. Soma Misra', role: 'Project Scientist', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Misra'] },
+  { name: 'Ms. Krishnendu E.', role: 'Project Associate', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Krishnendu', 'E. K.'] },
+  { name: 'Ms. Priyanka C.K.', role: 'Project Associate', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Priyanka', 'C.K., P'] },
+  { name: 'Ms. Shravani Kalamshere', role: 'MSc Student', photo: '', focus: '', bio: '', education: '', interests: [], email: '', links: [], match: ['Kalamshere'] },
+];
+const EMBEDDED_PUBS = [{"year": 2026, "type": "journal", "authors": "Srivastava, Ankur, Pradhan, M., Martin, G. M., Ineson, S., & Rao, S. A.", "title": "Role of Westerly Wind Bursts in driving the multi-year negative Indian Ocean Dipole of 2021–2022", "journal": "Mausam, 77(4), 1285–1294", "doi": "https://doi.org/10.54302/mausam.v77i4.7601", "latest": true}, {"year": 2026, "type": "journal", "authors": "Lin Wang, Zizhen Dong, Seok-Woo Son, Peng Hu, Raghavendra Ashrit, Yana Li, Thea Turkington, Hui Su, Donaldi Permana, Fengfei Song, Joseph Basconcillo, Shiromani Jayawardena, Tim Cowan, Rajashree Naha, Vladimir Semenov, Hiroshi G. Takahashi, Maheswar Pradhan", "title": "The 2025 Asian Summer Monsoon: Excessive Rainfall, High-impact Weather, and Climate Extremes", "journal": "Journal of Meteorological Research", "doi": "https://doi.org/10.1007/s13351-026-6228-9"}, {"year": 2026, "type": "journal", "authors": "Priyanka C.K, Maheswar Pradhan, Ankur Srivastava, Krishnendu E", "title": "Regional Contrast in Performance and Uncertainty of Bulk Air–Sea Flux Algorithms in the Arabian Sea and Bay of Bengal", "journal": "Regional Studies in Marine Science, 105392", "doi": "https://doi.org/10.1016/j.rsma.2026.105392"}, {"year": 2026, "type": "journal", "authors": "McTaggart-Cowan R., Magnusson L., Polichtchouk I., …, Pradhan M., Rath S., Richardson D.S., Separovic L., Reboita M.S., Skok G., Srivastava Ankur, Tolstykh M., … et al.", "title": "WP-MIP: An Artificial Intelligence, Hybrid, and Physically Based Model Intercomparison Project for Weather Prediction", "journal": "Bulletin of the American Meteorological Society", "doi": "https://doi.org/10.1175/BAMS-D-26-0012.1"}, {"year": 2026, "type": "journal", "authors": "Pradhan, M., C.K., P., Rao, S.A., Srivastava A., E. K.", "title": "SamudraFlux: leveraging direct flux measurements", "journal": "Theoretical and Applied Climatology, 157, 555", "doi": "https://doi.org/10.1007/s00704-026-06460-z"}, {"year": 2026, "type": "report", "authors": "Rao, K.P.C., Kumar, G.K., Subbarao, A.V.M., Dhulipala, R., Kumar, S., Srivastava, A., Pradhan, M., Rao, S.A., Vishnoi, L., Pai, D.S., et al.", "title": "Anticipatory Action and Response Plan for Maharashtra: Managing Agricultural Risks from El Niño-Induced Below-Normal Conditions", "journal": "ICRISAT, Hyderabad, India, in collaboration with ICAR-CRIDA, ILRI, IITM, and IMD", "pdf": "http://oar.icrisat.org/id/eprint/13644"}, {"year": 2026, "type": "journal", "authors": "Wang, L., Dong, Z., Cowan, T. et al.", "title": "The 2024 Asian–Australian Monsoon Year: Widespread Extremes with Notable Subseasonal Variability and Socioeconomic Impacts", "journal": "Journal of Meteorological Research, 40, 301–318", "doi": "https://doi.org/10.1007/s13351-026-5262-y"}, {"year": 2026, "type": "journal", "authors": "Alone, A., Srivastava, A., Rao, S.A. et al.", "title": "Seasonal forecasts of marine heat waves using Monsoon Mission Climate ForecaSt system", "journal": "Theoretical and Applied Climatology, 157, 274", "doi": "https://doi.org/10.1007/s00704-026-06218-7"}, {"year": 2026, "type": "journal", "authors": "Bhat, G. S., Jampana, Venkata, Pattabhi Rama Rao, E., Shiva Prasad, S., Kumar, Suresh, Praveen Kumar, B., Srinivasa Kumar, T., Sengupta, D., Ravichandran, M., Edson, J. B., Farrar, T. J., Rao Suryachandra, A., Maheshwar, Pradhan, Jayakumar, A., Anurose, T. J.", "title": "Year-long eddy covariance surface fluxes from a Bay of Bengal mooring compared with operational monsoon mission models", "journal": "Current Science, 130(5), 415–422", "doi": "https://doi.org/10.18520/cs/v130/i5/415-422"}, {"year": 2026, "type": "journal", "authors": "Nellipudi, N. R., Rao, S.A., Jain, D., Pillai, P.A., Srivastava, A., Pradhan, M.", "title": "Seasonal prediction of summer monsoon rainfall over homogeneous regions of India: evolution of monsoon mission coupled climate models", "journal": "Climate Dynamics, 64, 37", "doi": "https://doi.org/10.1007/s00382-025-08004-z"}, {"year": 2026, "type": "journal", "authors": "Srivastava, A., Martin, G.M., Pradhan, M., Rao, S.A. and Ineson, S.", "title": "The multi-year negative Indian Ocean Dipole of 2021–2022", "journal": "EGUsphere", "doi": "https://doi.org/10.5194/wcd-7-1-2026"}, {"year": 2025, "type": "journal", "authors": "Pradhan, M., Rao, S.A., Srivastava, A., Ratna, S.B.", "title": "Assessment of Deterministic and Probabilistic Seasonal Prediction Skill of the Indian Summer Monsoon and its Teleconnections", "journal": "CLIVAR Exchanges 84", "doi": "https://doi.org/10.36071/clivar.84.2025"}, {"year": 2025, "type": "journal", "authors": "Kiran, V.G., Rao, S.A., Pillai, P.A., Maurya, R.K.S., Srivastava, A., and Pradhan, M.", "title": "Evidence of the linkage between mesoscale eddy activity in the Bay of Bengal and Indian Summer Monsoon Rainfall", "journal": "Atmospheric Research, 108708", "doi": "https://doi.org/10.1016/j.atmosres.2025.108708"}, {"year": 2025, "type": "journal", "authors": "Suneeth, K. V., P. A. Pillai, S. A. Rao, D. Jain, M. Pradhan, and A. Srivastava", "title": "Assessment of Indian Summer Monsoon in Seasonal Hindcasts From Next-Generation GFDL and IITM Models", "journal": "International Journal of Climatology, e70068", "doi": "https://doi.org/10.1002/joc.70068"}, {"year": 2025, "type": "journal", "authors": "Pradhan, M., Rao, S.A., and Bhattacharya, A.", "title": "Modelling ocean diurnal cycle and its scale interaction to longer scale climatic variabilities", "journal": "Indian Journal of Geo-Marine Sciences, 53(05), 384–397", "doi": "https://doi.org/10.56042/ijms.v53i05.21671"}, {"year": 2025, "type": "journal", "authors": "Maurya, R.K.S., Pradhan, M., Rao, S.A., Jain, D., Srivastava, A., Pillai, P.A., Kiran, V.G., and Das, R.S.", "title": "Monsoon Low-Pressure Systems in Monsoon Mission Climate Forecast System Version 2", "journal": "International Journal of Climatology, e8891", "doi": "https://doi.org/10.1002/joc.8891"}, {"year": 2025, "type": "report", "authors": "Gill Martin, Pratibha Gautam, Hannah Ellis, Sarah Ineson, Richard Keane, Maheswar Pradhan, José M. Rodriguez, Ankur Srivastava", "title": "D2.2.10 (FY24-25) Understanding processes and identifying drivers of errors in the SASM simulation at a range of timescales", "journal": "January 2025"}, {"year": 2024, "type": "journal", "authors": "Dhage, P.M., Srivastava, A., Rao, S.A., Soni, A., and Pradhan, M.", "title": "Applicability of seasonal forecasts from dynamical models for reservoir management practices", "journal": "MAUSAM, 75(2), 559–572", "doi": "https://doi.org/10.54302/mausam.v75i2.6229"}, {"year": 2024, "type": "journal", "authors": "Jain, D., Rao, S. A., Dandi, R. A., Pillai, P. A., Srivastava, A., Pradhan, M., and Gangadharan, K. V.", "title": "Monsoon Mission Coupled Forecast System version 2.0: model description and Indian monsoon simulations", "journal": "Geoscientific Model Development, 17, 709–729", "doi": "https://doi.org/10.5194/gmd-17-709-2024"}, {"year": 2024, "type": "journal", "authors": "Pradhan, M., Rao, S.A. & Bhattacharya, A.", "title": "Towards a realistic MISO simulation: impact of rectification", "journal": "Climate Dynamics", "doi": "https://doi.org/10.1007/s00382-023-07053-6"}, {"year": 2024, "type": "report", "authors": "Maheswar Pradhan, Ankur Srivastava, Suryachandra A. Rao", "title": "Soil Moisture Feedback over Wet vs. Arid Regions of India", "journal": "Research activities in Earth system modeling, Working Group on Numerical Experimentation, Report No. 50, WCRP Report No. 12/2020, WMO, Geneva"}, {"year": 2024, "type": "report", "authors": "Ashish Alone, Ankur Srivastava, Maheswar Pradhan", "title": "Enhancing Extreme Rainfall Forecasting Through Machine Learning Techniques", "journal": "Research activities in Earth system modeling, Working Group on Numerical Experimentation, Report No. 50, WCRP Report No. 12/2020, WMO, Geneva"}, {"year": 2024, "type": "thesis", "authors": "Pradhan, M.", "title": "Improving Air-Sea Interaction in Coupled Models", "journal": "Ph.D Thesis, The Interdisciplinary Programme (IDP) in Climate Studies, Indian Institute of Technology Bombay, Mumbai, India", "pdf": "https://tropmet-my.sharepoint.com/:b:/g/personal/maheswar_tropmet_onmicrosoft_com/Ecwy0KX2nClDr89QUW4_G1oBJ_5ETmB_YvVUmeFsG7wVPQ?e=MR6Eqn"}, {"year": 2023, "type": "journal", "authors": "Das, R.S., Rao, S.A., Pillai, P.A. et al.", "title": "Role of south-west Indian orography in modulating large-scale monsoon circulation", "journal": "Theoretical and Applied Climatology, 154, 1277–1290", "doi": "https://doi.org/10.1007/s00704-023-04597-9"}, {"year": 2022, "type": "journal", "authors": "Pillai, P. A., Rao, S. A., V. Gangadharan, K., Pradhan, M., Srivastava, A., & Jain, D. K.", "title": "Impact of reduced ENSO variability and amplitude on ISMR prediction in the long-lead forecasts of monsoon mission CFS", "journal": "International Journal of Climatology, 42(16), 9166–9181", "doi": "https://doi.org/10.1002/joc.7809"}, {"year": 2022, "type": "journal", "authors": "Das, Renu S., Rao, Suryachandra A., Pillai, P.A., Srivastava, Ankur, Pradhan, M., Dandi, R.A.", "title": "Why coupled general circulation models overestimate the ENSO and Indian Summer Monsoon Rainfall (ISMR) relationship?", "journal": "Climate Dynamics, 1–17", "doi": "https://doi.org/10.1007/s00382-022-06253-w"}, {"year": 2022, "type": "journal", "authors": "Gade, S.V., Sreenivas, P., Rao, Suryachandra A., Srivastava, Ankur, Pradhan, M.", "title": "Impact of the Ensemble Kalman Filter based Coupled Data Assimilation System on Seasonal Prediction of Indian Summer Monsoon Rainfall", "journal": "Geophysical Research Letters, 49, e2021GL097184", "doi": "https://doi.org/10.1029/2021GL097184"}, {"year": 2022, "type": "journal", "authors": "Pradhan, M., Rao, S.A., Bhattacharya, A. and Balasubramanian, S.", "title": "Improvements in Diurnal Cycle and its Impact on Seasonal Mean by Incorporating COARE flux Algorithm in CFS", "journal": "Frontiers in Climate, 3, 792980", "doi": "https://doi.org/10.3389/fclim.2021.792980"}, {"year": 2021, "type": "journal", "authors": "Mohanty, M.R., Pradhan, M., Maurya, R.K.S. et al.", "title": "Evaluation of state-of-the-art GCMs in simulating Indian summer monsoon rainfall", "journal": "Meteorology and Atmospheric Physics, 133, 1429–1445", "doi": "https://doi.org/10.1007/s00703-021-00818-w"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Srivastava, A., Rao, S.A., Banerjee, D.S., Chatterjee, A., Francis, P.A., Sreejith, O.P., Gupta, M.D. and Prasad, V.S.", "title": "Are ocean-moored buoys redundant for prediction of Indian monsoon?", "journal": "Meteorology and Atmospheric Physics", "doi": "https://doi.org/10.1007/s00703-021-00792-3"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Rao, S. A., Doi, T., Pillai, P. A., Srivastava, A., & Behera, S.", "title": "Comparison of MMCFS and SINTEX-F2 for seasonal prediction of Indian summer monsoon rainfall", "journal": "International Journal of Climatology, 1–25", "doi": "https://doi.org/10.1002/joc.7169"}, {"year": 2021, "type": "journal", "authors": "Amat, H.B., Pradhan, M., Tejavath, C.T., Dey, Avijit, Rao, Suryachandra A., Sahai, A.K., Ashok, K.", "title": "Value addition to forecasting: towards Kharif rice crop predictability through local climate variations associated with Indo-Pacific climate drivers", "journal": "Theoretical and Applied Climatology, 144, 917–929", "doi": "https://doi.org/10.1007/s00704-021-03572-6"}, {"year": 2021, "type": "journal", "authors": "Pillai, P.A., Rao, Suryachandra A., Srivastava, Ankur, Dandi, R.A., Pradhan, M., Das, Renu S.", "title": "Impact of the tropical Pacific SST biases on the simulation and prediction of Indian summer monsoon rainfall in CFSv2, ECMWF-System4, and NMME models", "journal": "Climate Dynamics, 56, 1699–1715", "doi": "https://doi.org/10.1007/s00382-020-05555-1"}, {"year": 2021, "type": "journal", "authors": "Pradhan, M., Rao, Suryachandra A., Srivastava, Ankur.", "title": "Factors responsible for consecutive deficit Indian monsoons during 2014 and 2015", "journal": "Theoretical and Applied Climatology, 143, 1473–1486", "doi": "https://doi.org/10.1007/s00704-020-03486-9"}, {"year": 2021, "type": "report", "authors": "US CLIVAR Workshop", "title": "Tropical Pacific Observing Needs to Advance Process Understanding and Representation in Models Workshop", "journal": "Workshop Report"}, {"year": 2020, "type": "journal", "authors": "Srivastava, A., Rao, S.A., Pradhan, M., Pillai, P.A. and Prasad, V.S.", "title": "Gain of one-month lead time in seasonal prediction of Indian summer monsoon prediction: comparison of initialization strategies", "journal": "Theoretical and Applied Climatology", "doi": "https://doi.org/10.1007/s00704-020-03470-3"}, {"year": 2019, "type": "journal", "authors": "Rao, S.A., Goswami, B.N., Sahai, A.K., Rajagopal, E.N., Mukhopadhyay, P., Rajeevan, M., Nayak, S., Rathore, L.S., Shenoi, S.S.C., Ramesh, K.J. and Nanjundiah, R.", "title": "Monsoon Mission: A targeted activity to improve monsoon prediction across scales", "journal": "Bulletin of the American Meteorological Society", "doi": "https://doi.org/10.1175/BAMS-D-17-0330.1"}, {"year": 2019, "type": "journal", "authors": "Krishna, R.P.M., Rao, S.A., Srivastava, A., Kottu, H.P., Pradhan, M., Pillai, P., Dandi, R.A. and Sabeerali, C.T.", "title": "Impact of convective parameterization on the seasonal prediction skill of Indian summer monsoon", "journal": "Climate Dynamics", "doi": "https://doi.org/10.1007/s00382-019-04921-y"}, {"year": 2019, "type": "journal", "authors": "Rao, S.A., Pillai, P.A., Pradhan, M. and Srivastava, A.", "title": "Seasonal prediction of Indian summer monsoon in India: The past, the present and the future", "journal": "MAUSAM, 70(2), 265–276"}, {"year": 2019, "type": "report", "authors": "Gill Martin, Ankur Srivastava, Susmitha Joseph, Rajib Chattopadhay, José Rodriguez, Michael Vellinga, Richard Levine, Sean Milton, Maheswar Pradhan, Suryachandra A. Rao", "title": "Progress report on common and differing characteristics between modelling systems, with priority for future process study", "journal": "WCSSP-India Deliverable D2.1.1, July 2019"}, {"year": 2018, "type": "journal", "authors": "Pillai, P.A., Rao, S.A., Ramu, D.A., Pradhan, M. and George, G.", "title": "Seasonal prediction skill of Indian summer monsoon rainfall in NMME models and monsoon mission CFSv2", "journal": "International Journal of Climatology, 38, e847–e861", "doi": "https://doi.org/10.1002/joc.5413"}, {"year": 2017, "type": "journal", "authors": "Srivastava, A., Pradhan, M., Goswami, B.N. and Rao, S.A.", "title": "Regime shift of Indian summer monsoon rainfall to a persistent arid state: external forcing versus internal variability", "journal": "Meteorology and Atmospheric Physics, 131(2), 211–224", "doi": "https://doi.org/10.1007/s00703-017-0565-2"}, {"year": 2017, "type": "journal", "authors": "Pradhan, M., Rao, A.S., Srivastava, A., Dakate, A., Salunke, K. and Shameera, K.S.", "title": "Prediction of Indian summer-monsoon onset variability: A season in advance", "journal": "Scientific Reports, 7(1), 14229", "doi": "https://doi.org/10.1038/s41598-017-12594-y"}, {"year": 2017, "type": "journal", "authors": "Srivastava, A., Rao, S.A., Rao, D.N., George, G. and Pradhan, M.", "title": "Structure, characteristics, and simulation of monsoon low-pressure systems in CFS v2 coupled model", "journal": "Journal of Geophysical Research: Oceans, 122(8), 6394–6415", "doi": "https://doi.org/10.1002/2016JC012322"}, {"year": 2017, "type": "journal", "authors": "Pradhan, M., Yadav, R.K., Ramu Dandi, A., Srivastava, A., Phani, M.K. and Rao, S.A.", "title": "Shift in MONSOON–SST teleconnections in the tropical Indian Ocean and ENSEMBLES climate models' fidelity in its simulation", "journal": "International Journal of Climatology, 37(5), 2280–2294", "doi": "https://doi.org/10.1002/joc.4841"}, {"year": 2017, "type": "journal", "authors": "Ramu, D.A., Rao, S.A., Pillai, P.A., Pradhan, M., George, G., Rao, D.N., Mahapatra, S., Pai, D.S. and Rajeevan, M.", "title": "Prediction of seasonal summer monsoon rainfall over homogenous regions of India using dynamical prediction system", "journal": "Journal of Hydrology, 546, 103–112", "doi": "https://doi.org/10.1016/j.jhydrol.2017.01.010"}, {"year": 2017, "type": "journal", "authors": "Pai, D.S., Rao, A.S., Senroy, S., Pradhan, M., Pillai, P.A. and Rajeevan, M.", "title": "Performance of the operational and experimental long-range forecasts for the 2015 southwest monsoon rainfall", "journal": "Current Science, 112, 68–75", "doi": "https://doi.org/10.18520/cs/v112/i01/68-75"}, {"year": 2017, "type": "report", "authors": "D.S. Pai, O. P. Sreejith, A. Suryachandra Rao, Arti Bandgar, Kailas Sonawane, Madhuri Musale, Ankur Srivastava, Maheswar Pradhan, Gibies George and Ashish Dhakate", "title": "Operational and experimental long-range forecasts, Monsoon 2016", "journal": "Report"}, {"year": 2015, "type": "report", "authors": "Mujumdar, M., Gnanaseelan, C. and Rajeevan, M.", "title": "A Research Report on the 2015 Southwest Monsoon", "journal": "ESSO/IITM/SERP/SR/02 (2015)/185", "pdf": "http://www.tropmet.res.in/"}]; /* fallback; the live site reads assets/data/publications.json */
+(async () => {
+let PUBS = EMBEDDED_PUBS;
+try { const r = await fetch('assets/data/publications.json', {cache:'no-cache'}); if (r.ok) { const d = await r.json(); if (Array.isArray(d) && d.length) PUBS = d; } } catch {}
+{
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $ = id => document.getElementById(id);
+$('yr').textContent = new Date().getFullYear();
+const COLORS = ['#0a5c8c','#d4402a','#2b7a78','#7a4fa0','#c27c0e','#1f6fb2','#b0456a'];
+const initials = n => n.replace(/^(Dr|Ms|Mr|Mrs|Prof)\.?\s+/i,'').split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('');
+const avatar = (m, i, cls='av') => m.photo ? `<img class="${cls}" src="${esc(m.photo)}" alt="">` : `<span class="${cls}" style="background:${COLORS[i%COLORS.length]}" aria-hidden="true">${esc(initials(m.name))}</span>`;
+const safe = u => { try { const x = new URL(u, location.href); return /^(https?|mailto):$/.test(x.protocol) || /\.html$/.test(u) ? u : ''; } catch { return ''; } };
+const url = p => { const r = p.doi || p.pdf || ''; if (!r) return ''; return /^https?:\/\//i.test(r) ? r : 'https://doi.org/' + r; };
+const pubsOf = m => PUBS.filter(p => m.match.some(k => (p.authors||'').includes(k)));
+
+$('team').innerHTML = MEMBERS.map((m,i) => `<button class="person" data-i="${i}" aria-haspopup="dialog">
+  ${avatar(m,i)}<div><h3>${esc(m.name)}</h3><span class="role${m.pi?' pi':''}">${esc(m.role)}</span></div>
+  <p>${m.focus ? esc(m.focus) : 'Profile details coming soon.'}</p><span class="more">View profile →</span></button>`).join('');
+
+const dlg = $('dlg');
+function open(i) {
+  const m = MEMBERS[i], ps = m.pi ? pubsOf(m).filter(p => MEMBERS.slice(1).some(o => o.match.some(k => (p.authors||'').includes(k)))) : pubsOf(m);
+  const sec = (h, body) => `<div><h4>${h}</h4>${body || '<p class="empty">To be added.</p>'}</div>`;
+  const links = [m.email && `<a href="mailto:${esc(m.email)}">${esc(m.email)}</a>`, ...(m.links||[]).map(l => safe(l.url) && `<a href="${esc(l.url)}">${esc(l.label)} ↗</a>`)].filter(Boolean).join('');
+  $('dcontent').innerHTML = `<div class="dtop">${avatar(m,i)}<div><h3 id="dname">${esc(m.name)}</h3><div class="r">${esc(m.role)} · WeMetOcn</div></div><button class="x" aria-label="Close profile">×</button></div>
+  <div class="dbody">
+   ${sec('Research focus', m.focus && `<p>${esc(m.focus)}</p>`)}
+   ${sec('About', m.bio && `<p>${esc(m.bio)}</p>`)}
+   ${sec('Education', m.education && `<p>${esc(m.education)}</p>`)}
+   ${sec('Interests', m.interests?.length && `<div class="tags">${m.interests.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`)}
+   ${sec('Contact and links', links && `<div class="dlinks">${links}</div>`)}
+   ${sec(m.pi ? 'Publications with group members' : 'Publications with the group', ps.length && `<ol>${ps.map(p => { const u = url(p); return `<li>${u?`<a href="${esc(u)}">${esc(p.title)} ↗</a>`:esc(p.title)}<small>${p.year} · ${esc(p.journal||'')}</small></li>`; }).join('')}</ol>`)}
+  </div>`;
+  dlg.showModal();
+  dlg.querySelector('.x').addEventListener('click', () => dlg.close());
+}
+$('team').addEventListener('click', e => { const b = e.target.closest('.person'); if (b) open(+b.dataset.i); });
+dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+// group publications: any paper with a member other than the lead
+const others = MEMBERS.filter(m => !m.pi);
+let ap = PUBS.filter(p => others.some(m => m.match.some(k => (p.authors||'').includes(k)))).sort((a,b)=>b.year-a.year);
+const bold = a => { let s = esc(a); MEMBERS.forEach(m => m.match.forEach(k => { const e = esc(k); s = s.split(e).join(`<b>${e}</b>`); })); return s; };
+$('plist').innerHTML = ap.length ? ap.map(p => { const u = url(p); return `<li><span class="y">${p.year}</span><div><h3>${u?`<a href="${esc(u)}">${esc(p.title)} ↗</a>`:esc(p.title)}</h3><div class="j">${esc(p.journal||'')}</div><div class="au">${bold(p.authors||'')}</div></div></li>`; }).join('')
+  : '<li><span></span><div>Group publications will appear here.</div></li>';
+}
+})();
+</script>
+</body>
+</html>
