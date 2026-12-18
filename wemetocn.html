@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WeMetOcn · Air–sea interaction lab</title>
-<meta name="claude:search" content="A research group page for a lab working on improving air–sea interaction in climate models. Visitors read the lab's focus areas, browse member cards that open into full profiles, and see the group's joint publications. It opens with an animated diagram of heat, moisture and momentum moving between ocean and atmosphere, in deep sea blue with a warm red accent. Similar to a university lab or team page.">
+<meta name="claude:search" content="A research group page, with a four-step illustrated explainer of how the ocean paces monsoon rain, for a lab working on improving air–sea interaction in climate models. Visitors read the lab's focus areas, browse member cards that open into full profiles, and see the group's joint publications. It opens with an animated diagram of heat, moisture and momentum moving between ocean and atmosphere, in deep sea blue with a warm red accent. Similar to a university lab or team page.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -93,17 +93,49 @@ nav.links a.home{border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14
 </g></g></svg></figure>
 </div></section>
 
+
+
 <style>
-.focus .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
-.area{background:var(--soft);border-radius:16px;padding:24px}
-.area b{display:block;font:700 15px 'Source Sans 3',sans-serif;color:var(--hot);margin-bottom:8px}
-.area p{margin:8px 0 0;color:var(--mute);font-size:16px}
-@media(max-width:900px){.focus .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.focus .grid{grid-template-columns:1fr}}
+.explain{background:linear-gradient(#1b4536,#102b22);color:#e8f1ec}
+.explain .kick{color:#ff8f73!important}
+.explain .intro{max-width:70ch;font-size:18px;margin:16px 0 8px}
+.ekey{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:#d3e6dc;margin:14px 0 28px}
+.ekey span{display:flex;align-items:center;gap:8px}.ekey i{display:inline-block;width:24px;height:6px;border-radius:3px}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.stp{background:#ffffff0d;border-radius:18px;padding:22px 22px 24px}
+.stp h3{display:flex;gap:12px;align-items:center;font-size:21px;color:#fff}
+.stp h3 b{flex:none;width:34px;height:34px;border-radius:50%;background:#ff7a5c;display:grid;place-items:center;font:700 17px Archivo,sans-serif}
+.stp svg{display:block;width:100%;height:auto;margin:10px 0 6px}
+.stp p{margin:0;font-size:16px;color:#d3e6dc}
+.whyb{margin-top:22px;background:#ffffff14;border-radius:18px;padding:26px 28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px;align-items:start}
+.whyb h3{font-size:26px;color:#fff}.whyb ul{margin:0;padding-left:1.1em}.whyb li{margin-bottom:8px}.whyb li b{color:#ffd27a}
+.whyb .btn{margin-top:16px;color:#fff}
+.areas-h{font-size:clamp(24px,3vw,34px);color:#fff;margin:clamp(48px,7vw,80px) 0 0}
+.explain .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:24px}
+.area{background:#ffffff0d;border-radius:16px;padding:24px}
+.area b{display:block;font:700 15px 'Source Sans 3',sans-serif;color:#ff8f73;margin-bottom:8px}
+.area h3{color:#fff}.area p{margin:8px 0 0;color:#cfe2d7;font-size:16px}
+@media(max-width:900px){.explain .grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.explain .grid{grid-template-columns:1fr}}
+@media(max-width:860px){.steps,.whyb{grid-template-columns:1fr}}
 </style>
-<section class="focus" id="focus"><div class="wrap">
+<section class="explain" id="focus"><div class="wrap">
 <p class="kick">Our focus</p>
-<h2>Getting the ocean surface right in climate models</h2>
+<h2 style="color:#fff">How the ocean paces the monsoon</h2>
+<p class="intro">Monsoon rain arrives in active spells and breaks, with rain bands that form near the equator and march north towards India every few weeks. The sea surface stores the sun’s heat during the breaks and hands it back to the atmosphere during the active spells. Here is one cycle over the Bay of Bengal.</p>
+<div class="ekey"><span><i style="background:#ffd27a"></i>sunlight</span><span><i style="background:#ff7a5c"></i>heat from the sea</span><span><i style="background:#8fd3ff"></i>evaporation</span><span><i style="background:#3f6a86;outline:2px solid #9fc8e2"></i>surface wind</span></div>
+<div class="steps">
+<article class="stp"><h3><b>1</b>The break: sunshine warms a thin skin of sea</h3><svg id="p1" viewBox="0 0 1000 330" role="img" aria-label="Clear skies over the Bay of Bengal, sunlight warming a thin surface layer that is warmest in the north"></svg><p>Under clear skies and light winds, sunlight pours into the ocean. With little wind to stir it, the heat stays in a thin surface layer and sea-surface temperature climbs day after day. Every afternoon an even thinner diurnal warm layer forms on top and fades overnight.</p></article>
+<article class="stp"><h3><b>2</b>Warm water feeds the next storm</h3><svg id="p2" viewBox="0 0 1000 330" role="img" aria-label="Evaporation and heat rising from the warm northern bay while a new rain band forms near the equator"></svg><p>The warmer the sea, the more water evaporates and the more heat flows into the air. This warm, moist air fuels deep convection. A new rain band, born near the equator, is drawn north towards the warmest water.</p></article>
+<article class="stp"><h3><b>3</b>The active spell: the ocean pays back</h3><svg id="p3" viewBox="0 0 1000 330" role="img" aria-label="Storm clouds and strong winds over the northern bay, with a cooler, fresher surface beneath them"></svg><p>Thick clouds shade the sea while strong winds boost evaporation and stir the upper ocean, so the surface cools. Rain and river water from the Ganga and Brahmaputra spread a light, fresh layer that acts like a lid on the northern bay.</p></article>
+<article class="stp"><h3><b>4</b>Rain moves onto land, and the cycle restarts</h3><svg id="p4" viewBox="0 0 1000 330" role="img" aria-label="Rain clouds over India while sunlight warms the bay again"></svg><p>The rain band pushes over India, bringing the downpours that farms and reservoirs depend on. Behind it the skies clear, the winds ease and the sea warms again, setting up the next active spell.</p></article>
+</div>
+<div class="whyb">
+<div><h3>Why this matters for forecasts</h3><p>Coupled models used for monsoon prediction must capture these air–sea links to get the timing and strength of active and break spells right. This is what WeMetOcn works on.</p><a class="btn" href="assets/images/site/monsoon-air-sea-infographic.png">Download the infographic ↓</a></div>
+<ul><li><b>The daily cycle of the sea surface</b>, which models with coarse upper-ocean layers tend to smooth out.</li><li><b>Realistic surface fluxes</b> of heat, moisture and momentum, from bulk formulas such as COARE checked against measurements at sea.</li><li><b>The thin freshwater layer</b> of the northern bay, which controls how strongly the surface warms and cools.</li></ul>
+</div>
+<p style="font-size:14px;color:#9fc8e2;margin:14px 0 0">Schematic, not to scale.</p>
+<h3 class="areas-h">Getting the ocean surface right in climate models</h3>
 <div class="grid">
 <article class="area"><b>Bulk flux algorithms</b><h3>How models compute surface fluxes</h3><p>Testing and improving the parameterizations, such as COARE, that convert winds, temperature and humidity into heat and momentum fluxes.</p></article>
 <article class="area"><b>Observations</b><h3>Direct flux measurements</h3><p>Using direct and buoy-based measurements over the Arabian Sea and Bay of Bengal to quantify flux uncertainty and benchmark algorithms.</p></article>
@@ -252,6 +284,92 @@ $('plist').innerHTML = ap.length ? ap.map(p => { const u = url(p); return `<li><
   : '<li><span></span><div>Group publications will appear here.</div></li>';
 }
 })();
+</script>
+<script>
+{
+function draw(id, o){
+ const s=document.getElementById(id); let h='';
+ const X0=60,X1=840,TOP=190,FR=232,BOT=310,DX=40,DY=-26; // slab geometry
+ // defs: surface SST gradient + depth gradient
+ const stops=o.sst.map((c,i)=>`<stop offset="${i/(o.sst.length-1)}" stop-color="${c}"/>`).join('');
+ h+=`<defs><linearGradient id="${id}sst" x1="0" x2="1">${stops}</linearGradient>
+  <linearGradient id="${id}deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe3f5"/><stop offset=".45" stop-color="#3f93c9"/><stop offset="1" stop-color="#0f4f86"/></linearGradient>
+  ${["ffd27a","ff7a5c","8fd3ff","3f6a86"].map(c=>`<marker id="${id}m${c}" viewBox="0 0 10 10" markerWidth="3.2" markerHeight="3.2" refX="5" refY="5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#${c}"/></marker>`).join("")}</defs>`;
+ // front face (depth)
+ h+=`<path d="M${X0} ${FR} H${X1} V${BOT} H${X0}Z" fill="url(#${id}deep)" stroke="#06263d" stroke-width="3"/>`;
+ // surface-layer band on front face, coloured by SST, thickness varies (thin in north)
+ const ml=o.ml||[34,26,16];
+ h+=`<path d="M${X0} ${FR} H${X1} V${FR+ml[2]} Q${(X0+X1)/2} ${FR+ml[1]} ${X0} ${FR+ml[0]}Z" fill="url(#${id}sst)" opacity=".95"/>`;
+ h+=`<path d="M${X0} ${FR+ml[0]} Q${(X0+X1)/2} ${FR+ml[1]} ${X1} ${FR+ml[2]}" fill="none" stroke="#ffffff" stroke-width="2" stroke-dasharray="6 6" opacity=".8"/>`;
+ if(o.fresh){h+=`<path d="M${o.fresh[0]} ${FR+3} H${X1} V${FR+9} H${o.fresh[0]}Z" fill="#e8f7ff" opacity=".85"/>`;}
+ // top face
+ h+=`<path d="M${X0} ${FR} L${X0+DX} ${TOP} H${X1+DX} L${X1} ${FR}Z" fill="url(#${id}sst)" stroke="#06263d" stroke-width="3"/>`;
+ // land on the right
+ h+=`<path d="M${X1} ${FR} L${X1+DX} ${TOP} L${X1+DX+20} 150 L${X1+DX+70} 120 L${X1+DX+110} 140 V${BOT-10} L${X1+DX+110} ${BOT} H${X1}Z" fill="#a8743f" stroke="#06263d" stroke-width="3"/>`;
+ h+=`<path d="M${X1+DX} ${TOP} L${X1+DX+20} 150 L${X1+DX+70} 120 L${X1+DX+110} 140 L${X1+DX+110} 170 Q${X1+DX+60} 168 ${X1+DX} ${TOP}Z" fill="#2f7a46" stroke="#06263d" stroke-width="3"/>`;
+ h+=`<text x="${X1+DX+55}" y="${BOT-26}" fill="#fff" font-family="Source Sans 3" font-weight="700" font-size="26" text-anchor="middle">India</text>`;
+ if(!o.noBay) h+=`<text x="${X1-14}" y="${BOT-16}" fill="#fff" font-family="Source Sans 3" font-weight="600" font-size="25" text-anchor="end">Bay of Bengal</text>`;
+ if(o.axis){h+=`<text x="${X0}" y="${BOT+0}" dy="0" fill="#fff"></text>`;
+  h+=`<g font-family="Source Sans 3" font-size="25" fill="#bfe0f3"><text x="${X0+4}" y="28">← South (equator)</text><text x="${X1+DX+110}" y="28" text-anchor="end">North (India) →</text></g>`;}
+ // sun
+ if(o.sun){const [sx,sy]=o.sun;h+=`<circle cx="${sx}" cy="${sy}" r="30" fill="#ffd27a"/>`;
+  for(let k=0;k<10;k++){const a=k*Math.PI/5;h+=`<path d="M${sx+Math.cos(a)*40} ${sy+Math.sin(a)*40} L${sx+Math.cos(a)*52} ${sy+Math.sin(a)*52}" stroke="#ffd27a" stroke-width="4" stroke-linecap="round"/>`;}}
+ // clouds: list of [x, size]
+ (o.clouds||[]).forEach(([cx,sz,dx])=>{
+   const b=(dx==='land'?150:TOP+4), w=sz, X=cx;
+   // anvil
+   h+=`<path d="M${X-w*1.1} ${b-w*2.05} Q${X-w*.2} ${b-w*2.35} ${X+w*1.5} ${b-w*2.15} Q${X+w*1.1} ${b-w*1.95} ${X+w*.45} ${b-w*1.85} L${X-w*.35} ${b-w*1.85} Q${X-w*.8} ${b-w*1.9} ${X-w*1.1} ${b-w*2.05}Z" fill="#eef4f8" stroke="#b9c9d4" stroke-width="2"/>`;
+   // tower of puffs, widening downward
+   const puffs=[[0,-1.75,.36],[-.18,-1.5,.38],[.22,-1.45,.36],[0,-1.2,.42],[-.32,-1.0,.36],[.34,-.95,.4],[0,-.72,.46],[-.42,-.5,.38],[.45,-.48,.4],[-.15,-.32,.42],[.22,-.3,.42]];
+   h+=`<g fill="#ffffff" stroke="#b9c9d4" stroke-width="2">`+puffs.map(([px,py,r])=>`<circle cx="${X+px*w}" cy="${b+py*w}" r="${r*w}"/>`).join('')+`</g>`;
+   h+=`<g fill="#ffffff">`+puffs.map(([px,py,r])=>`<circle cx="${X+px*w}" cy="${b+py*w}" r="${r*w-2.5}"/>`).join('')+`</g>`;
+   h+=`<path d="M${X-w*.62} ${b-w*.12} H${X+w*.66}" stroke="#9fb3c3" stroke-width="${w*.16}" stroke-linecap="round"/>`;
+   for(let k=0;k<8;k++){const rx=X-w*.5+k*w*.15;h+=`<path d="M${rx} ${b-w*.02} l-7 ${28}" stroke="#bfe6ff" stroke-width="3" stroke-linecap="round" opacity=".9"/>`;}
+ });
+ (o.small||[]).forEach(([cx,sz])=>{const b=TOP-4;h+=`<g fill="#fff" stroke="#c9d6df" stroke-width="2"><ellipse cx="${cx}" cy="${b-sz*.5}" rx="${sz*.5}" ry="${sz*.4}"/><ellipse cx="${cx+sz*.35}" cy="${b-sz*.35}" rx="${sz*.4}" ry="${sz*.3}"/></g>`;});
+ // land rain
+ if(o.landRain){for(let k=0;k<9;k++){const x=X1+DX+5+k*11;h+=`<path d="M${x} ${112-o.landRain} l-5 24" stroke="#bfe6ff" stroke-width="3" stroke-linecap="round"/>`;}}
+ // arrows: [x, type, scale]
+ const col={sun:'#ffd27a',heat:'#ff7a5c',evap:'#8fd3ff'};
+ (o.flux||[]).forEach(([x,t,k])=>{
+   const y=TOP+10, L=34*k;
+   if(t==='sun') h+=`<path d="M${x} ${y-L-30} V${y-8}" stroke="${col.sun}" stroke-width="${5+3*k}" marker-end="url(#${id}mffd27a)" stroke-linecap="round"/>`;
+   else h+=`<path d="M${x} ${y-4} V${y-L-10}" stroke="${col[t]}" stroke-width="${5+3*k}" marker-end="url(#${id}m${col[t].slice(1)})" stroke-linecap="round"/>`;
+ });
+ (o.wind||[]).forEach(([x,k])=>{const y=TOP+14+((x*7)%9);h+=`<path d="M${x} ${y} h${50+40*k}" stroke="#3f6a86" stroke-width="${4+5*k}" marker-end="url(#${id}m3f6a86)" stroke-linecap="round" opacity=".95"/>`;});
+ // labels: [x,y,text,anchor]
+ (o.labels||[]).forEach(([x,y,t,a])=>{
+   const w=t.length*13.2+34;const x0=a==='end'?x-w:a==='middle'?x-w/2:x;
+   h+=`<g><rect x="${x0}" y="${y-30}" width="${w}" height="42" rx="21" fill="#06263d" opacity=".88"/><text x="${x0+w/2}" y="${y}" fill="#fff" font-family="Source Sans 3" font-size="25" font-weight="600" text-anchor="middle">${t}</text></g>`;});
+ s.innerHTML=h;
+}
+
+// 1 break: sunny north, warming
+draw('p1',{axis:true,sst:['#cfe7f5','#f5d4c8','#f3a68c','#ee7a5c','#e8603f'],sun:[600,60],
+ small:[[150,40]],
+ flux:[[470,'sun',1],[560,'sun',1],[650,'sun',1],[740,'sun',1]],
+ wind:[[150,.1],[380,.05]],ml:[40,26,12],
+ labels:[[420,300,'thin warm layer','middle'],[110,130,'calm, clear skies','start']]});
+// 2 warm water feeds storm: convection near equator moving north, evaporation from warm north
+draw('p2',{sst:['#e9eef4','#f6c6b6','#f29475','#ec6d4f','#e5513a'],sun:[760,56],
+ clouds:[[200,62],[300,50]],small:[[380,30]],
+ flux:[[480,'evap',1],[560,'heat',1],[640,'evap',1.3],[720,'heat',1.2]],
+ wind:[[110,.6],[260,.5],[420,.3]],ml:[40,26,12],
+ labels:[[235,300,'new rain band forms','middle'],[620,90,'more evaporation over warm water','middle']]});
+// 3 active: storms over northern bay, cooling, fresh layer
+draw('p3',{noBay:true,sst:['#f6d9cf','#f3c0ae','#cfe6f4','#a9d3ee','#9ccbea'],fresh:[520],
+ clouds:[[580,64],[690,58],[790,48]],small:[[470,30]],
+ flux:[[300,'sun',.7]],
+ wind:[[420,1],[560,1],[700,.9]],ml:[42,30,14],
+ labels:[[650,300,'cooler, fresher surface','middle'],[90,120,'skies clearing in the south','start']]});
+// 4 rain over land, restart
+draw('p4',{sst:['#f7c2ae','#f4d3c7','#dceaf4','#b5d8ef','#a6cfea'],sun:[190,56],landRain:0,
+ clouds:[[935,46,'land']],small:[[760,34]],
+ flux:[[150,'sun',1],[240,'sun',1],[330,'sun',.9]],
+ wind:[[540,.6],[690,.7]],ml:[40,28,14],
+ labels:[[260,300,'warming again','middle'],[760,40,'heavy rain over India','middle']]});
+
+}
 </script>
 </body>
 </html>
