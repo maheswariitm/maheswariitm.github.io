@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>WeMetOcn · Air–sea interaction lab</title>
 <meta name="claude:search" content="A research group page, with a four-step illustrated explainer of how the ocean paces monsoon rain, for a lab working on improving air–sea interaction in climate models. Visitors read the lab's focus areas, browse member cards that open into full profiles, and see the group's joint publications. It opens with an animated diagram of heat, moisture and momentum moving between ocean and atmosphere, in deep sea blue with a warm red accent. Similar to a university lab or team page.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/images/site/wemetocn-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Sora:wght@600&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#071a29);--soft:light-dark(#eaf3f9,#0c2537);--ink:light-dark(#0c1c2b,#e7eff5);--mute:light-dark(#4d6274,#9db3c4);--line:light-dark(#d3e2ec,#1f3c52);--sea:light-dark(#0a5c8c,#5fb0e0);--deep:#08385a;--hot:light-dark(#d4402a,#ff7a5c);--card:light-dark(#ffffff,#0e2a3e)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -29,7 +29,7 @@ section{padding-block:clamp(56px,8vw,104px)}html{scroll-padding-top:72px;scroll-
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(10px);color:#fff}
 header .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 18px Archivo,sans-serif;margin-right:auto}
-.brand i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:#fff;color:var(--deep);font-style:normal;font-size:15px}
+.brand svg{flex:none}.wm{font-family:Sora,Archivo,sans-serif;font-weight:600;letter-spacing:-.045em}
 nav.links{display:flex;gap:4px;overflow-x:auto}
 nav.links a{color:#d6e7f3;text-decoration:none;font-size:15px;padding:10px;border-radius:8px;white-space:nowrap}
 nav.links a:hover{color:#fff;background:#ffffff14}
@@ -37,7 +37,7 @@ nav.links a.home{border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14
 @media(max-width:640px){nav.links a:not(.home){display:none}}
 </style>
 <header><div class="wrap">
-<a class="brand" href="#top"><i>W</i>WeMetOcn</a>
+<a class="brand" href="#top" aria-label="WeMetOcn Climate Lab"><svg width="44" height="30" viewBox="8 8 104 72" aria-hidden="true"><path d="M12 44 A32 32 0 0 1 76 44 Z" fill="#E0A274"/><path d="M44 44 A32 32 0 0 0 108 44 Z" fill="#60A5FA"/></svg><span class="wm" style="color:#fff">We<span style="color:#E0A274">Met</span><span style="color:#60A5FA">Ocn</span></span></a>
 <nav class="links" aria-label="Main"><a href="#focus">Focus</a><a href="#members">Members</a><a href="#papers">Publications</a><a href="#join">Join</a><a class="home" href="index.html">← Maheswar Pradhan</a></nav>
 </div></header>
 
@@ -46,6 +46,7 @@ nav.links a.home{border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(80vh,680px);padding-block:48px}
 .hero .tag{color:#bcd6e8;font-size:19px;margin:0}
 .hero h1{font-size:clamp(44px,6.5vw,84px);font-weight:700;margin:8px 0 18px}
+.hero h1.lock{display:flex;align-items:center;gap:clamp(14px,2vw,26px);flex-wrap:wrap}.hero h1.lock svg{width:clamp(96px,11vw,150px);height:auto}.hero h1.lock>span{display:flex;flex-direction:column;gap:8px}.hero h1.lock svg,.card h3 svg,footer svg{flex:none}.hero h1.lock small{font:500 clamp(16px,1.6vw,21px) "Source Sans 3",sans-serif;color:#bcd6e8;letter-spacing:.01em}
 .hero .lede{font-size:20px;color:#e3eef6;max-width:32em;margin:0 0 28px}
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn.pri{background:#fff;color:var(--deep);border-color:#fff}
@@ -62,7 +63,7 @@ nav.links a.home{border:1.5px solid #ffffff55;border-radius:999px;padding:8px 14
 <section class="hero" id="top"><div class="wrap">
 <div>
 <p class="tag">Research group · Monsoon Mission, IITM Pune</p>
-<h1>WeMetOcn</h1>
+<h1 class="lock"><svg width="150" height="104" viewBox="8 8 104 72" aria-hidden="true"><path d="M12 44 A32 32 0 0 1 76 44 Z" fill="#E0A274"/><path d="M44 44 A32 32 0 0 0 108 44 Z" fill="#60A5FA"/></svg><span><span class="wm" style="color:#fff">We<span style="color:#E0A274">Met</span><span style="color:#60A5FA">Ocn</span></span><small>Climate Lab</small></span></h1>
 <p class="lede">We work on improving air–sea interaction in climate models: how heat, moisture and momentum cross the ocean surface, and how representing that exchange better sharpens monsoon simulations and forecasts.</p>
 <div class="ctas"><a class="btn pri" href="#members">Meet the team</a><a class="btn" href="#focus">What we study</a></div>
 </div>
@@ -212,9 +213,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 </style>
 <section class="join" id="join"><div class="wrap">
 <div><p class="kick">Join us</p><h2>Interested in air–sea interaction?</h2><p>We welcome enquiries from MSc and MTech students looking for dissertation projects, and from researchers interested in collaborating on flux observations, coupled modelling or monsoon prediction.</p><a class="btn" href="mailto:maheswar@tropmet.res.in">Email the group lead</a></div>
-<div class="card"><h3>WeMetOcn</h3><p>Monsoon Mission Group, Indian Institute of Tropical Meteorology<br>Dr. Homi Bhabha Road, Pashan, Pune 411008</p><a href="mailto:maheswar@tropmet.res.in">maheswar@tropmet.res.in</a><a href="index.html">Dr. Maheswar Pradhan’s homepage →</a></div>
+<div class="card"><h3 style="display:flex;align-items:center;gap:12px"><svg width="52" height="36" viewBox="8 8 104 72" aria-hidden="true"><path d="M12 44 A32 32 0 0 1 76 44 Z" fill="#E0A274"/><path d="M44 44 A32 32 0 0 0 108 44 Z" fill="#60A5FA"/></svg><span class="wm" style="color:#fff">We<span style="color:#E0A274">Met</span><span style="color:#60A5FA">Ocn</span></span></h3><p>Monsoon Mission Group, Indian Institute of Tropical Meteorology<br>Dr. Homi Bhabha Road, Pashan, Pune 411008</p><a href="mailto:maheswar@tropmet.res.in">maheswar@tropmet.res.in</a><a href="index.html">Dr. Maheswar Pradhan’s homepage →</a></div>
 </div></section>
-<footer><div class="wrap"><span>© <span id="yr">2026</span> WeMetOcn · IITM Pune</span><a href="#top">Back to top ↑</a></div></footer>
+<footer><div class="wrap"><span style="display:flex;align-items:center;gap:10px"><svg width="34" height="24" viewBox="8 8 104 72" aria-hidden="true"><path d="M12 44 A32 32 0 0 1 76 44 Z" fill="#E0A274"/><path d="M44 44 A32 32 0 0 0 108 44 Z" fill="#60A5FA"/></svg><span>© <span id="yr">2026</span> WeMetOcn Climate Lab · IITM Pune</span></span><a href="#top">Back to top ↑</a></div></footer>
 
 <script>
 /* ===== Edit member details here =====
